@@ -1,0 +1,49 @@
+# HPC Configuration for Chemistry RAG Pipeline
+# Update these values for your specific HPC environment
+
+model:
+  name: "llama3:latest"
+  # HPC Connection Settings
+  base_url: "http://compute-node-1:11434"  # Replace with your HPC node
+  # Alternative connection methods:
+  # base_url: "http://10.0.0.100:11434"  # IP address
+  # base_url: "http://ollama-service:11434"  # Service name
+  # base_url: "http://localhost:11434"  # If running on same node
+  
+  # Connection settings
+  timeout: 300  # Increased timeout for HPC
+  retry_attempts: 3
+  
+  # Model parameters
+  temperature: 0.1
+  max_tokens: 2048
+
+embeddings:
+  model_name: "allenai/scibert_scivocab_uncased"
+  device: "cpu"  # Change to "cuda" if GPU available on HPC
+  
+rag:
+  top_k: 3
+  chunk_size: 1000
+  chunk_overlap: 200
+  
+data:
+  green_book_chunks: "data/green_book_chunks_all.json"
+  vectorstore_path: "scripts/data/vectorstore_enhanced"
+  results_path: "results/"
+
+# HPC-specific settings
+hpc:
+  # Node information
+  compute_nodes: ["indigo54"]
+  ollama_port: 11434
+  
+  # Authentication (if required)
+  use_auth: false
+  username: ""
+  password: ""
+  
+  # Network settings
+  verify_ssl: false  # Set to true if using HTTPS
+  proxy: ""  # Proxy settings if needed
+

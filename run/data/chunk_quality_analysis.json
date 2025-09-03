@@ -1,0 +1,6072 @@
+{
+  "total_chunks": 665,
+  "length_stats": {
+    "average": 859.2,
+    "minimum": 4,
+    "maximum": 11649,
+    "short_chunks": 92,
+    "long_chunks": 65
+  },
+  "content_quality": {
+    "empty_chunks": 0,
+    "incomplete_sentences": 641,
+    "broken_equations": 160,
+    "metadata_quality": 0,
+    "total_chunks": 665
+  },
+  "chemistry_analysis": {
+    "average_chemistry_score": 0.851,
+    "total_units_found": 14,
+    "total_symbols_found": 12,
+    "total_formulas_found": 186,
+    "chemistry_rich_chunks": 557,
+    "chemistry_poor_chunks": 20
+  },
+  "problematic_chunks": [
+    {
+      "chunk_id": 0,
+      "content_preview": "## FUNDAMENTAL PHYSICAL CONSTANT",
+      "length": 32,
+      "issues": [
+        "Too short",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 1,
+      "content_preview": "S The data given in this table are from the CODATA recommended values of 2018 and published in 2021 ...",
+      "length": 175,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 2,
+      "content_preview": "s/, accessed March 6, 2022). The revision of the SI became effective on May 20, 2019 and a subset of...",
+      "length": 134,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 3,
+      "content_preview": "s was published in 2018 [18], also listed in the SI Brochure [3]. The standard uncertainty in the le...",
+      "length": 236,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 4,
+      "content_preview": "| Quantity | Symbol | Value | Notes |\n| :--- | :--- | :--- | :--- |\n| magnetic constant | $\\mu_{0}$ ...",
+      "length": 3897,
+      "issues": [
+        "Too long",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 5,
+      "content_preview": "| $\\mu_{0}$ | $1.25663706212(19) \\times 10^{-6} \\mathrm{~N} \\mathrm{~A}^{-2}$ | |\n| speed of light i...",
+      "length": 198,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 6,
+      "content_preview": "| $\\varepsilon_{0}=1 /\\left(\\mu_{0} c_{0}{ }^{2}\\right)$ | $8.8541878128(13) \\times 10^{-12} \\mathrm...",
+      "length": 144,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 7,
+      "content_preview": "| $h$ | $6.62607015 \\times 10^{-34} \\mathrm{~J} \\mathrm{~s}$ (defined) | 1 |\n| | $\\hbar=h /(2 \\pi)$ ...",
+      "length": 542,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 8,
+      "content_preview": "| $m_{\\mathrm{u}}=1 \\mathrm{u}$ | $1.66053906660(50) \\times 10^{-27} \\mathrm{~kg}$ | 3 |\n| molar mas...",
+      "length": 110,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 9,
+      "content_preview": "| $M_{\\mathrm{u}}$ | $0.99999999965(30) \\times 10^{-3} \\mathrm{~kg} \\mathrm{~mol}^{-1}$ | 4 |\n| Avog...",
+      "length": 113,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 10,
+      "content_preview": "| $N_{\\mathrm{A}}, L$ | $6.02214076 \\times 10^{23} \\mathrm{~mol}^{-1}$ (defined) | 1 |\n| Boltzmann c...",
+      "length": 107,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 11,
+      "content_preview": "| $k, k_{\\mathrm{B}}$ | $1.380649 \\times 10^{-23} \\mathrm{~J} \\mathrm{~K}^{-1}$ (defined) | 1 |\n| Fa...",
+      "length": 114,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 12,
+      "content_preview": "| $F=N_{\\mathrm{A}} e$ | $9.648533212 \\ldots \\times 10^{4} \\mathrm{C} \\mathrm{mol}^{-1}$ (exact) | 5...",
+      "length": 126,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 13,
+      "content_preview": "| $R=N_{\\mathrm{A}} k$ | $8.314462618 \\ldots \\mathrm{~J} \\mathrm{~K}^{-1} \\mathrm{~mol}^{-1}$ (exact...",
+      "length": 356,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 14,
+      "content_preview": "| $\\alpha=\\mu_{0} e^{2} c_{0} /(2 h)$ | $7.2973525693(11) \\times 10^{-3}$ | |\n| Bohr radius | $a_{0}...",
+      "length": 385,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 15,
+      "content_preview": "| $R_{\\infty}=E_{\\mathrm{h}} /\\left(2 h c_{0}\\right)$ | $1.0973731568160(21) \\times 10^{7} \\mathrm{~...",
+      "length": 678,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 16,
+      "content_preview": "| $\\sigma=2 \\pi^{5} k^{4} /\\left(15 h^{3} c_{0}{ }^{2}\\right)$ | $5.670374419 \\ldots \\times 10^{-8} ...",
+      "length": 193,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 17,
+      "content_preview": "| $c_{1}=2 \\pi h c_{0}{ }^{2}$ | $3.741771852 \\ldots \\times 10^{-16} \\mathrm{~W} \\mathrm{~m}^{2}$ (e...",
+      "length": 145,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 18,
+      "content_preview": "| $c_{2}=h c_{0} / k$ | $1.438776877 \\ldots \\times 10^{-2} \\mathrm{~m} \\mathrm{~K}$ (exact) | 5, 6 |...",
+      "length": 121,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 19,
+      "content_preview": "of gravitation | $G$ | $6.67430(15) \\times 10^{-11} \\mathrm{~m}^{3} \\mathrm{~kg}^{-1} \\mathrm{~s}^{-...",
+      "length": 237,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 20,
+      "content_preview": "| $K_{\\mathrm{J}}=2 e / h$ | $4.835978484 \\ldots \\times 10^{14} \\mathrm{~Hz} \\mathrm{~V}^{-1}$ (exac...",
+      "length": 135,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 21,
+      "content_preview": "| $R_{\\mathrm{K}}=h / e^{2}$ | $2.581280745 \\ldots \\times 10^{4} \\Omega$ (exact) | 5, 6 |\n [^0] [^0]...",
+      "length": 119,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 22,
+      "content_preview": "is defined in the SI as of May 20, 2019 [3,17] (and refs. therein). (2) For the defined irrational n...",
+      "length": 679,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 23,
+      "content_preview": "$N_{\\mathrm{A}}$, the Boltzmann constant",
+      "length": 40,
+      "issues": [
+        "Too short",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 24,
+      "content_preview": "$k$, the Planck constant",
+      "length": 24,
+      "issues": [
+        "Too short",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 25,
+      "content_preview": "$h$, and the speed of light in vacuum $c_{0}$ are defined fundamental constant",
+      "length": 78,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 26,
+      "content_preview": "s, consequently the Faraday constant",
+      "length": 36,
+      "issues": [
+        "Too short",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 27,
+      "content_preview": ", the molar gas constant",
+      "length": 24,
+      "issues": [
+        "Too short",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 28,
+      "content_preview": ", the Stefan-Boltzmann constant",
+      "length": 31,
+      "issues": [
+        "Too short",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 29,
+      "content_preview": ", the first and second radiation constant",
+      "length": 41,
+      "issues": [
+        "Too short",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 30,
+      "content_preview": "s, as well as the von Klitzing and Josephson constant",
+      "length": 53,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 31,
+      "content_preview": "s have no uncertainty. (6) When expressed in SI units, the numerical value of this constant",
+      "length": 91,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 33,
+      "content_preview": "### 4.10 GENERAL CHEMISTRY \n| Name | Symbol | Definition | SI unit | Notes |\n| :--- | :--- | :--- | ...",
+      "length": 172,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 34,
+      "content_preview": "| Name | Symbol | Definition | SI unit | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| number of en...",
+      "length": 2236,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 35,
+      "content_preview": "| $N_{\\mathrm{A}}, L$ | | $\\mathrm{mol}^{-1}$ | 2 |\n| amount of substance | $n$ | $n=N / N_{\\mathrm{...",
+      "length": 375,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 36,
+      "content_preview": "| $m_{\\mathrm{u}}$ | $m_{\\mathrm{u}}=m_{\\mathrm{a}}\\left({ }^{12} \\mathrm{C}\\right) / 12$ | kg | 4 |...",
+      "length": 261,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 37,
+      "content_preview": "| $M_{\\mathrm{u}}$ | $M_{\\mathrm{u}}=m_{\\mathrm{u}} N_{\\mathrm{A}}$ | $\\mathrm{kg} \\mathrm{mol}^{-1}...",
+      "length": 2969,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 38,
+      "content_preview": "| Name | Symbol | Definition | SI unit | Notes |\n| --- | --- | --- | --- | --- |\n| solubility | $s$ ...",
+      "length": 533,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 39,
+      "content_preview": "(Notes continued) (11) Amount concentration is sometimes called molarity. Units commonly used for am...",
+      "length": 837,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 40,
+      "content_preview": ". Units commonly used for amount concentration are $\\mathrm{mol} \\mathrm{L}^{-1}$ (or $\\mathrm{mol} ...",
+      "length": 868,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 41,
+      "content_preview": "., often denoted $\\mathrm{M}, \\mathrm{mM}, \\mu \\mathrm{M}$ etc. (pronounced molar, see also Section ...",
+      "length": 710,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 42,
+      "content_preview": "can be written as $$ 0=\\sum_{j} \\nu_{j} \\mathrm{~B}_{j} $$ where $\\mathrm{B}_{j}$ denotes a species ...",
+      "length": 774,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 43,
+      "content_preview": ". They are negative for reactants and positive for products. The values of the stoichiometric number...",
+      "length": 137,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 44,
+      "content_preview": "is written. $n_{\\mathrm{B}, 0}$ denotes the value of $n_{\\mathrm{B}}$ at \"zero time\", when $\\xi=0 \\m...",
+      "length": 576,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 45,
+      "content_preview": "$$ n_{j}=n_{j, 0}+\\nu_{j} \\xi $$ The extent of reaction depends on how the reaction is written, but ...",
+      "length": 1003,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 46,
+      "content_preview": "e and equation",
+      "length": 14,
+      "issues": [
+        "Too short",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 47,
+      "content_preview": "s): (a) On a microscopic level they can denote an atom of the element. For example, Cl denotes a chl...",
+      "length": 1859,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 48,
+      "content_preview": "e (as a right superscript). $$ \\text { Examples } \\mathrm{Mn}^{\\mathrm{VII}} \\text {, manganese(VII)...",
+      "length": 459,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 49,
+      "content_preview": "e As in the case of chemical symbols of elements, chemical formula",
+      "length": 66,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 50,
+      "content_preview": "e have two different meanings: (a) On a microscopic level they denote one atom, one molecule, one io...",
+      "length": 378,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 51,
+      "content_preview": ". The radical nature of an entity may be expressed by adding a dot to the symbol. The nomenclature f...",
+      "length": 570,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 52,
+      "content_preview": "for a more complex ion, spacing for charge number may be added (staggered arrangement), which is the...",
+      "length": 1045,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 53,
+      "content_preview": "denotes a sample of a chemical substance (not necessarily stable, or capable of existing in isolated...",
+      "length": 231,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 54,
+      "content_preview": "unit\" (which is not a unit of a quantity!) is an entity specified as a group of atoms (see (iii) and...",
+      "length": 246,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 55,
+      "content_preview": "is used in expressions like $\\rho\\left(\\mathrm{H}_{2} \\mathrm{SO}_{4}\\right)$ to indicate the mass d...",
+      "length": 145,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 56,
+      "content_preview": "$\\mathrm{H}_{2} \\mathrm{SO}_{4}$ does not specify a particular state of sulfuric acid. When specifyi...",
+      "length": 134,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 57,
+      "content_preview": "is often multiplied with a factor, normally a small integer or a fraction, see examples in (iv) and ...",
+      "length": 121,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 58,
+      "content_preview": "e may be written in different ways according to the information they convey. ## (iii) Equation",
+      "length": 94,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 59,
+      "content_preview": "s for chemical reactions (a) On a microscopic level the reaction equation",
+      "length": 73,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 60,
+      "content_preview": "represents an elementary reaction (an event involving single atoms, molecules, and radicals), or the...",
+      "length": 761,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 61,
+      "content_preview": ", with the following meanings: $$ \\begin{array}{ll} \\mathrm{H}_{2}+\\mathrm{Br}_{2}=2 \\mathrm{HBr} & ...",
+      "length": 131,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 62,
+      "content_preview": "} \\\\ \\mathrm{H}_{2}+\\mathrm{Br}_{2} \\rightarrow 2 \\mathrm{HBr} & \\text { net forward reaction } \\\\ \\...",
+      "length": 438,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 63,
+      "content_preview": "s are often balanced with integer stoichiometric numbers (first equation",
+      "length": 72,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 64,
+      "content_preview": "in Examples) or per one exchanged electron (second equation",
+      "length": 59,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 65,
+      "content_preview": "in Examples): $$ \\begin{array}{ll} \\text { Examples } & 2 \\mathrm{KMn}^{\\mathrm{VII}^{-}} \\mathrm{O}...",
+      "length": 1078,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 66,
+      "content_preview": "is the same for all substances and is the reciprocal of the Avogadro constant",
+      "length": 77,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 67,
+      "content_preview": ". The elementary entities may be chosen as convenient, not necessarily as physically real individual...",
+      "length": 1406,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 68,
+      "content_preview": "| Examples | $n(\\mathrm{Cl}), n_{\\mathrm{Cl}}$ | amount of Cl , amount of chlorine atoms |\n| :--- | ...",
+      "length": 916,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 69,
+      "content_preview": "Using definitions of various quantities we can derive equation",
+      "length": 62,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 70,
+      "content_preview": "s like $$ \\begin{aligned} & n\\left((1 / 5) \\mathrm{KMnO}_{4}\\right)=5 n\\left(\\mathrm{KMnO}_{4}\\right...",
+      "length": 624,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 71,
+      "content_preview": "entity, and for solid metals it is the atom. $$ \\begin{aligned} \\text { Examples } & \\text { \" } 2 \\...",
+      "length": 497,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 72,
+      "content_preview": "$p V=n R T$, the entity implied in the definition of $n$ should be an independently translating part...",
+      "length": 365,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 73,
+      "content_preview": "or symbol, and should be printed in roman (upright) type without a full stop (period). \n| a, ads | s...",
+      "length": 1458,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 74,
+      "content_preview": "| a, ads | species adsorbed on a surface | g | gas or vapor |\n| :--- | :--- | :--- | :--- |\n| aq | a...",
+      "length": 261,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 75,
+      "content_preview": "| Examples | $\\mathrm{HCl}(\\mathrm{g})$ | hydrogen chloride in the gaseous state |\n| :--- | :--- | :...",
+      "length": 318,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 76,
+      "content_preview": "The symbols $g, l$, etc. to denote gas phase, liquid phase, etc., are also sometimes used as a right...",
+      "length": 889,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 77,
+      "content_preview": "., are also sometimes used as a right superscript, and the Greek letter symbols $\\alpha, \\beta$, etc...",
+      "length": 893,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 78,
+      "content_preview": ". in a general notation. $$ \\begin{array}{ll} \\text { Examples } & V_{\\mathrm{m}}{ }^{1}, V_{\\mathrm...",
+      "length": 848,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 79,
+      "content_preview": ". (2) The 'Avogadro number' [3] is the numerical value of the Avogadro constant when expressed in $\\...",
+      "length": 746,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 80,
+      "content_preview": ".02214076 \\times 10^{23}$. The symbol $L$ is used to avoid confusion with number of entity A . (3) T...",
+      "length": 830,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 81,
+      "content_preview": ". The symbol $L$ is used to avoid confusion with number of entity A . (3) The definition applies to ...",
+      "length": 881,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 82,
+      "content_preview": ". (3) The definition applies to a specific entity B which should always be indicated by a subscript ...",
+      "length": 897,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 83,
+      "content_preview": ".g. $n_{\\mathrm{B}}$ or $n(\\mathrm{~B}) ; N_{\\mathrm{B}}$ refers to the number of a specific entity ...",
+      "length": 897,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 84,
+      "content_preview": ". When more entities are involved one uses $\\mathrm{B}_{j}$ and a summation index $j$ runs over all ...",
+      "length": 893,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 85,
+      "content_preview": ".g. $m_{j}=m\\left(\\mathrm{~B}_{j}\\right)$. When the chemical composition is written out, parentheses...",
+      "length": 885,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 86,
+      "content_preview": ". Example When the amount of $\\mathrm{O}_{2}$ is equal to $3 \\mathrm{~mol}, n\\left(\\mathrm{O}_{2}\\ri...",
+      "length": 830,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 87,
+      "content_preview": ". Thus $n\\left((1 / 2) \\mathrm{O}_{2}\\right)=2 n\\left(\\mathrm{O}_{2}\\right)$. (4) $m_{\\mathrm{u}}$ i...",
+      "length": 795,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 88,
+      "content_preview": ".e. $m_{\\mathrm{u}}=1 \\mathrm{u}$. The dalton, symbol Da , is used as an alternative name for the un...",
+      "length": 825,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 89,
+      "content_preview": ". The dalton, symbol Da , is used as an alternative name for the unified atomic mass unit. (5) Conce...",
+      "length": 895,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 90,
+      "content_preview": ". (5) Concerning the names 'mole fraction', 'molar mass', 'molar volume' etc. see footnote 2, p. 4. ...",
+      "length": 896,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 91,
+      "content_preview": ". see footnote 2, p. 4. (6) The definition applies to pure substance B , where $m_{\\mathrm{B}}$ is i...",
+      "length": 859,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 92,
+      "content_preview": ". (7) For historical reasons the terms \"molecular weight\" and \"atomic weight\" are still used. For mo...",
+      "length": 895,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 93,
+      "content_preview": ". For molecules $M_{\\mathrm{r}}$ is the relative molecular mass or \"molecular weight\". For atoms $M_...",
+      "length": 880,
+      "issues": [
+        "Broken equation"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 94,
+      "content_preview": "### 4.11 CHEMICAL THERMODYNAMICS The names and symbols of the more generally used quantities given h...",
+      "length": 1005,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 95,
+      "content_preview": "| Name | Symbol | Definition | SI unit | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| heat | $Q, q...",
+      "length": 2486,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 96,
+      "content_preview": "pressure | $C_{p}$ | $C_{p}=(\\partial H / \\partial T)_{p}$ | $\\mathrm{J} \\mathrm{K}^{-1}$ | |\n| at c...",
+      "length": 107,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 97,
+      "content_preview": "volume | $C_{V}$ | $C_{V}=(\\partial U / \\partial T)_{V}$ | $\\mathrm{J} \\mathrm{K}^{-1}$ | |\n| ratio ...",
+      "length": 2904,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 98,
+      "content_preview": "| Name | Symbol | Definition | SI unit | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| standard par...",
+      "length": 3034,
+      "issues": [
+        "Too long",
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 99,
+      "content_preview": ", pressure basis | $K^{\\ominus}, K K_{p}$ | $K^{\\ominus}=\\exp \\left(-\\Delta_{\\mathrm{r}} G^{\\ominus}...",
+      "length": 820,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 100,
+      "content_preview": "| $k_{\\mathrm{H}}$ | $k_{\\mathrm{H}, \\mathrm{B}}=\\lim _{x_{\\mathrm{B}} \\rightarrow 0}\\left(f_{\\mathr...",
+      "length": 930,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 101,
+      "content_preview": ", the pressure dependence of the activity has been neglected as is often done for condensed phases a...",
+      "length": 966,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 102,
+      "content_preview": "\" is recommended [62]. Many chemists prefer the symbol $K$ and the name \"thermodynamic equilibrium c...",
+      "length": 107,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 103,
+      "content_preview": "\". (15) These quantities are not in general dimensionless. One can define in an analogous way an equ...",
+      "length": 117,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 104,
+      "content_preview": "in terms of fugacity $K_{f}$, etc. The equilibrium constant",
+      "length": 59,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 105,
+      "content_preview": "of dissolution of an electrolyte (describing the equilibrium between excess solid phase and solvated...",
+      "length": 323,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 106,
+      "content_preview": "for an acid dissociation is $K_{\\mathrm{a}}$, for base hydrolysis $K_{\\mathrm{b}}$, and for water di...",
+      "length": 347,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 107,
+      "content_preview": "are $\\mathrm{Pa} \\mathrm{kg} \\mathrm{mol}^{-1}$ or $\\mathrm{Pa} \\mathrm{m}^{3} \\mathrm{~mol}^{-1}$, ...",
+      "length": 2018,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 108,
+      "content_preview": "| adsorption | ads | mixing of fluids | mix |\n| :--- | :--- | :--- | :--- |\n| atomization | at | rea...",
+      "length": 490,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 109,
+      "content_preview": "## (ii) Recommended superscripts",
+      "length": 32,
+      "issues": [
+        "Too short",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 110,
+      "content_preview": "| activated complex, transition state | $\\ddagger, \\neq$ | infinite dilution | $\\infty$ |\n| :--- | :...",
+      "length": 233,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 111,
+      "content_preview": "## (iii) Examples of the use of the symbol $\\Delta$ The symbol $\\Delta$ denotes a change in an exten...",
+      "length": 720,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 112,
+      "content_preview": "$$ \\Delta_{\\mathrm{r}} H=\\sum_{\\mathrm{B}} \\nu_{\\mathrm{B}} H_{\\mathrm{B}}=(\\partial H / \\partial \\x...",
+      "length": 181,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 113,
+      "content_preview": "when giving numerical values for such quantities in order to define the extent of reaction $\\xi$ and...",
+      "length": 906,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 114,
+      "content_preview": "s $$ \\Delta_{\\mathrm{r}} H^{\\ominus}=\\sum_{\\mathrm{B}} \\nu_{\\mathrm{B}} H_{\\mathrm{B}}^{\\ominus} \\qu...",
+      "length": 683,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 115,
+      "content_preview": "is $\\Delta_{\\mathrm{r}} G^{\\ominus}=-R T \\ln K^{\\ominus}$. The product of the activities is the reac...",
+      "length": 377,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 116,
+      "content_preview": "is written so that the stoichiometric number $\\nu$ of the substance is -1 . Example The standard ent...",
+      "length": 730,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 117,
+      "content_preview": "is written so that the stoichiometric number $\\nu$ of the substance is +1 . Similarly, the term atom...",
+      "length": 272,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 118,
+      "content_preview": "is written so that the stoichiometric number $\\nu$ of the substance is -1 . (iv) Standard states [1....",
+      "length": 1870,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 119,
+      "content_preview": "pressure $p=p^{\\theta}$ is then given by the expression $$ \\mu_{\\mathrm{B}}\\left(m_{\\mathrm{B}}\\righ...",
+      "length": 318,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 120,
+      "content_preview": "s then have $c$ in place of $m$ throughout. Occasionally amount fraction $x$ is used in place of $m$...",
+      "length": 128,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 121,
+      "content_preview": "s then have $x$ in place of $m$ throughout, and $x^{\\ominus}=1$. Although the standard state of a so...",
+      "length": 2506,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 122,
+      "content_preview": "in integrated form is $\\Delta U=Q+W . Q>0$ and $W>0$ indicate an increase in the energy of the syste...",
+      "length": 832,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 123,
+      "content_preview": ". Q>0$ and $W>0$ indicate an increase in the energy of the system. (2) $T$ is the absolute or thermo...",
+      "length": 874,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 124,
+      "content_preview": ". see footnote 2, p. 4. (4) The definition applies to pure substance. However, the concept of molar ...",
+      "length": 859,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 125,
+      "content_preview": ". However, the concept of molar and specific quantities may also be applied to mixtures. $n$ is the ...",
+      "length": 861,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 126,
+      "content_preview": ". (5) $X$ is an extensive quantity, whose SI unit is $[X]$. The entities should be specified for mol...",
+      "length": 864,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 127,
+      "content_preview": ". (6) Another set of \"pressure virial coefficients\" may be defined by expanding $p V_{\\mathrm{m}}$ i...",
+      "length": 853,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 129,
+      "content_preview": "### 4.12 CHEMICAL KINETICS AND PHOTOCHEMISTRY The recommendations given here are based on previous I...",
+      "length": 1557,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 130,
+      "content_preview": "| Name | Symbol | Definition | SI unit | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| rate of chan...",
+      "length": 1775,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 131,
+      "content_preview": ", rate coefficient | $k, k(T)$ | $v=k \\prod_{\\mathrm{B}} c_{\\mathrm{B}}{ }^{m_{\\mathrm{B}}}$ | $\\lef...",
+      "length": 188,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 132,
+      "content_preview": "of unimolecular reaction | $k_{\\text {uni }}, k_{\\text {uni }}\\left(T, c_{\\text {M }}\\right)$ | $v=k...",
+      "length": 3348,
+      "issues": [
+        "Too long",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 133,
+      "content_preview": "| Name | Symbol | Definition | SI unit | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| half life | ...",
+      "length": 2350,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 134,
+      "content_preview": "(7) $\\tau$ is defined as the time interval in which a concentration perturbation $\\Delta c$ falls to...",
+      "length": 260,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 135,
+      "content_preview": "$$ E_{\\mathrm{A}}=-R \\mathrm{~d}(\\ln k) / \\mathrm{d}(1 / T) $$ The term Arrhenius activation energy ...",
+      "length": 192,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 136,
+      "content_preview": "s with different \"activation energies\" are also being used. $E_{\\mathrm{A}}$ and $A$ can depend on t...",
+      "length": 166,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 137,
+      "content_preview": "in the hard sphere collision model, but generally it is energy dependent. One may furthermore define...",
+      "length": 634,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 138,
+      "content_preview": ". (12) The first index refers to the final and the second to the initial channel. $i$ and $j$ denote...",
+      "length": 963,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 139,
+      "content_preview": "|S_{j i}\\right|",
+      "length": 15,
+      "issues": [
+        "Too short",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 140,
+      "content_preview": "^{2}$ is the probability that collision partners incident in channel $i$ will emerge in channel $j$....",
+      "length": 615,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 141,
+      "content_preview": "$k$ and these quantities of activation is more generally \n| Name | Symbol | Definition | SI unit | N...",
+      "length": 903,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 142,
+      "content_preview": "| Name | Symbol | Definition | SI unit | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| standard Gib...",
+      "length": 2200,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 143,
+      "content_preview": "of bimolecular reaction at collision energy $E_{\\mathrm{t}}$ | $k_{\\mathrm{bi}}\\left(E_{\\mathrm{t}}\\...",
+      "length": 534,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 144,
+      "content_preview": "| $K_{\\mathrm{M}}, K_{\\mathrm{m}}$ | $v=\\frac{V[\\mathrm{~S}]}{K_{\\mathrm{M}}+[\\mathrm{S}]}$ | $\\math...",
+      "length": 390,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 145,
+      "content_preview": "$k_{\\mathrm{f}}$ | | $\\frac{\\mathrm{d}[h \\nu]_{\\mathrm{f}}}{\\mathrm{d} t}=k_{\\mathrm{f}} c^{*}$ | $\\...",
+      "length": 609,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 146,
+      "content_preview": ". A rate constant",
+      "length": 17,
+      "issues": [
+        "Too short",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 147,
+      "content_preview": "for a reaction of order $n$ is obtained by multiplication with $\\left(c^{\\ominus}\\right)^{1-n}$. For...",
+      "length": 586,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 148,
+      "content_preview": "tion of transition state theory results in the equation",
+      "length": 55,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 149,
+      "content_preview": "for $k_{\\infty}$ as given in the table for a unimolecular reaction in the high pressure limit, and f...",
+      "length": 870,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 150,
+      "content_preview": "arises in the treatment of a mechanism of enzyme catalysis $$ \\mathrm{E}+\\mathrm{S} \\underset{k_{-1}...",
+      "length": 414,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 151,
+      "content_preview": "can be written as a matrix equation",
+      "length": 35,
+      "issues": [
+        "Too short",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 152,
+      "content_preview": ", with the concentration vector $\\boldsymbol{c}=\\left(c_{1}, c_{2}, \\ldots, c_{n}\\right)^{\\top}$ and...",
+      "length": 2612,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 153,
+      "content_preview": "|\\frac{\\mathrm{d} \\xi / \\mathrm{d} t}{\\mathrm{~d} n_{\\gamma} / \\mathrm{d} t}\\right|",
+      "length": 83,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 154,
+      "content_preview": "$$ which is the rate of conversion divided by the rate of photon absorption. (17) For exponential de...",
+      "length": 417,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 155,
+      "content_preview": "of fluorescence. For a predissociation $\\Gamma_{\\mathrm{p}}$ is related to the predissociation rate ...",
+      "length": 108,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 156,
+      "content_preview": "$k_{\\mathrm{p}}$. However, linewidths may also have other contributions in practice. (18) The einste...",
+      "length": 503,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 157,
+      "content_preview": ". $$ \\begin{array}{lrl} \\text { Example } & \\mathrm{A} \\rightarrow \\mathrm{~B}+\\mathrm{C} & \\text { ...",
+      "length": 432,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 158,
+      "content_preview": "defining the reaction rate and rate constant",
+      "length": 44,
+      "issues": [
+        "Too short",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 159,
+      "content_preview": "from the equation",
+      "length": 17,
+      "issues": [
+        "Too short",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 160,
+      "content_preview": "defining the elementary reaction and rate law. Example Recombination of methyl radicals in the high ...",
+      "length": 291,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 161,
+      "content_preview": "$2 \\mathrm{CH}_{3}=\\mathrm{C}_{2} \\mathrm{H}_{6}$ the definition of the reaction rate gives $$ v_{C}...",
+      "length": 300,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 162,
+      "content_preview": ". It is recommended always to state explicitly the stoichiometric equation",
+      "length": 74,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 163,
+      "content_preview": "and the differential equation",
+      "length": 29,
+      "issues": [
+        "Too short",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 164,
+      "content_preview": "for the reaction rate to avoid ambiguities. If no other statement is made, the stoichiometric coeffi...",
+      "length": 144,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 165,
+      "content_preview": "(for the elementary reaction). However, it is not always possible to use a reaction equation",
+      "length": 92,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 166,
+      "content_preview": "as stoichiometric equation",
+      "length": 26,
+      "issues": [
+        "Too short",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 167,
+      "content_preview": ". Example The trimolecular reaction for hydrogen atoms The elementary reaction is $\\mathrm{H}+\\mathr...",
+      "length": 215,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 168,
+      "content_preview": "is $2 \\mathrm{H}=\\mathrm{H}_{2}$ and the definition of the reaction rate gives $$ v_{c}=-\\frac{1}{2}...",
+      "length": 280,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 169,
+      "content_preview": "is a different elementary reaction (a very unlikely one). Other examples include catalyzed reactions...",
+      "length": 199,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 170,
+      "content_preview": "$\\mathrm{A}=\\mathrm{B}$ and the rate $v_{c}=-\\mathrm{d}[\\mathrm{A}] / \\mathrm{d} t=k[\\mathrm{~A}][\\m...",
+      "length": 460,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 171,
+      "content_preview": "of the reaction. When the amount of a catalyst cannot be expressed as a number of elementary entitie...",
+      "length": 790,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 172,
+      "content_preview": ". (3) Note that the rate of concentration change $r_{\\mathrm{B}}$ with entity B and $v$ can also be ...",
+      "length": 574,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 173,
+      "content_preview": "; also the second equation",
+      "length": 26,
+      "issues": [
+        "Too short",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 174,
+      "content_preview": "for the rate of reaction follows from the first only if the volume $V$ is constant",
+      "length": 82,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 175,
+      "content_preview": "and $c_{\\mathrm{B}}$ is uniform throughout (more generally, the definition applies to local concentr...",
+      "length": 507,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 176,
+      "content_preview": "$k$ or $k(T)$ and pre-exponential factors $A$ are usually quoted in either $\\left(\\mathrm{dm}^{3} \\m...",
+      "length": 448,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 177,
+      "content_preview": "s are frequently quoted as decadic logarithms.",
+      "length": 46,
+      "issues": [
+        "Too short"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 178,
+      "content_preview": "### 4.13 ELECTROCHEMISTRY Electrochemical concepts, terminology and symbols are more extensively des...",
+      "length": 234,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 179,
+      "content_preview": "| Name | Symbol | Definition | SI unit | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| Faraday cons...",
+      "length": 1927,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 180,
+      "content_preview": "| F | $F=e N_{\\mathrm{A}}$ | $\\mathrm{C} \\mathrm{mol}^{-1}$ | |\n| charge number of an ion | $z$ | $z...",
+      "length": 2201,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 181,
+      "content_preview": "unit of an electrolyte $\\mathrm{A}_{\\nu+} \\mathrm{B}_{\\nu-}$. Example For $\\mathrm{Al}_{2}\\left(\\mat...",
+      "length": 3015,
+      "issues": [
+        "Too long",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 182,
+      "content_preview": "|\\nu_{\\mathrm{e}}\\right|",
+      "length": 24,
+      "issues": [
+        "Too short",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 184,
+      "content_preview": "| Name | Symbol | Definition | SI unit | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| equilibrium ...",
+      "length": 2071,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 185,
+      "content_preview": "| $k_{\\mathrm{c}}$ | $I_{\\mathrm{c}}=-n F A k_{\\mathrm{c}} \\prod_{\\mathrm{B}}\\left(c_{\\mathrm{B}}{ }...",
+      "length": 185,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 186,
+      "content_preview": "| $k_{\\mathrm{a}}$ | $I_{\\mathrm{a}}=n F A k_{\\mathrm{a}} \\prod_{\\mathrm{B}}\\left(c_{\\mathrm{B}}{ }^...",
+      "length": 1189,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 187,
+      "content_preview": ". $\\sum \\nu_{i} \\ln a_{i}$ refers to the electrode reaction written as a reduction, where $a_{i}$ ar...",
+      "length": 6197,
+      "issues": [
+        "Too long",
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 188,
+      "content_preview": "|solution interface, resulting from the charge transfer due to an electrode reaction proceeding as r...",
+      "length": 6401,
+      "issues": [
+        "Too long",
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 189,
+      "content_preview": "\\mathrm{H}^{+}{ }_{\\%}^{\\sharp}: \\mathrm{M}^{z+} \\mid \\mathrm{M} $$ and relates to the reaction $$ \\...",
+      "length": 423,
+      "issues": [
+        "Broken equation"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 190,
+      "content_preview": "### 4.14 COLLOID AND SURFACE CHEMISTRY The recommendations given here are based on more extensive IU...",
+      "length": 5617,
+      "issues": [
+        "Too long",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 191,
+      "content_preview": "| Name | Symbol | Definition | SI unit | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| specific sur...",
+      "length": 1281,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 192,
+      "content_preview": "(1) The subscript s designates any surface area where adsorption or deposition may occur. $m$ design...",
+      "length": 666,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 193,
+      "content_preview": ". $m$ designates the mass of a solid adsorbent. (2) The value of $n_{\\mathrm{B}}{ }^{\\mathrm{a}}$ de...",
+      "length": 881,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 194,
+      "content_preview": ". (2) The value of $n_{\\mathrm{B}}{ }^{\\mathrm{a}}$ depends on the thickness assigned to the surface...",
+      "length": 876,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 195,
+      "content_preview": ". 44). (3) The values of $n_{\\mathrm{B}}{ }^{\\sigma}$ and $\\Gamma_{\\mathrm{B}}$ depend on the conven...",
+      "length": 889,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 196,
+      "content_preview": ". They are given by the excess amount of $B$ or surface concentration of $B$ over values that would ...",
+      "length": 851,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 197,
+      "content_preview": ". See [1.e], and also additional recommendations on this page. (4) $N_{\\mathrm{B}}{ }^{\\mathrm{a}}$ ...",
+      "length": 884,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 199,
+      "content_preview": "| ccc | critical coagulation concentration |\n| :--- | :--- |\n| cmc | critical micellisation concentr...",
+      "length": 166,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 201,
+      "content_preview": "| Name | Symbol | Definition | SI unit | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| flux of mass...",
+      "length": 1564,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 202,
+      "content_preview": "[^0] ### 4.15.1 Transport characteristic numbers: Quantities of dimension one The following symbols ...",
+      "length": 451,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 203,
+      "content_preview": "pressure ( $c_{p}$ ), diffusion coefficient ( $D$ ), mass transfer coefficient ( $k_{\\mathrm{d}}$ )....",
+      "length": 2487,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 204,
+      "content_preview": "| Name | Symbol | Definition | Notes |\n| :--- | :--- | :--- | :--- |\n| Reynolds number | Re | $R e=\\...",
+      "length": 576,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 205,
+      "content_preview": "(1) This quantity applies to the transport of matter in binary mixtures [61]. The name Sherwood numb...",
+      "length": 846,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 206,
+      "content_preview": ". The name Sherwood number and symbol Sh have been widely used for this quantity. [^0]: (1) A vector...",
+      "length": 877,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 207,
+      "content_preview": ". [^0]: (1) A vector quantity, $\\boldsymbol{q}_{m}=(\\mathrm{d} m / \\mathrm{d} t) \\boldsymbol{e}$, wh...",
+      "length": 849,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 208,
+      "content_preview": ". Similar definitions apply to any extensive quantity. (2) The flux density of molecules, $J_{N}$, d...",
+      "length": 720,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 209,
+      "content_preview": ". (2) The flux density of molecules, $J_{N}$, determines either the rate at which the surface would ...",
+      "length": 895,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 210,
+      "content_preview": ". In studying the exposure of a surface to a gas, surface scientists find it useful to use the produ...",
+      "length": 898,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 211,
+      "content_preview": ". The unit langmuir (symbol L ) corresponds to the exposure of a surface to a gas at $10^{-6}$ Torr ...",
+      "length": 883,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 212,
+      "content_preview": ". (3) In previous editions of the Green Book [2.a,2.b], the term \"flux\" was used for what is now cal...",
+      "length": 862,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 213,
+      "content_preview": ". The term \"density\" in the name of an intensive physical quantity usually implies \"extensive quanti...",
+      "length": 889,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 215,
+      "content_preview": "## 5 UNCERTAINTY The tables present a summary of basic principles based on the GUM [8] approach to e...",
+      "length": 804,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 216,
+      "content_preview": ". ### 5.1 REPORTING UNCERTAINTY FOR A SINGLE MEASURED QUANTITY Uncertainties for a measured quantity...",
+      "length": 811,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 217,
+      "content_preview": ". We use the notation $X$ for measured quantities, $x$ for measured values, and $u_{\\mathrm{c}}$ for...",
+      "length": 837,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 219,
+      "content_preview": "| Name | Symbol | Definition | Notes |\n| :--- | :--- | :--- | :--- |\n| Statistics | | | |\n| number o...",
+      "length": 998,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 220,
+      "content_preview": "[^0]Some commercial, industrial, and regulatory applications require a measure of uncertainty that d...",
+      "length": 885,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 221,
+      "content_preview": ". In these cases the expanded uncertainty $U$ is used, and is obtained by multiplying the combined s...",
+      "length": 862,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 222,
+      "content_preview": ". Thus $U=k u_{\\mathrm{c}}(y)$ and it is confidently believed that $Y$ is greater than or equal to $...",
+      "length": 836,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 223,
+      "content_preview": ". Typically, $k$ is in the range of two to three. When the normal distribution applies and $u_{\\math...",
+      "length": 857,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 224,
+      "content_preview": ".e., $k=2$ ) defines an interval having a level of confidence of approximately $95 \\%$, and $U=3 u_{...",
+      "length": 900,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 225,
+      "content_preview": ".02217 \\mathrm{~g}$ or $m_{\\mathrm{s}}=(100.02147 \\pm 0.00070) \\mathrm{g}$ where 0.7 mg is the expan...",
+      "length": 885,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 226,
+      "content_preview": ".02147 \\pm 0.00070) \\mathrm{g}$ where 0.7 mg is the expanded uncertainty with a coverage factor 2 . ...",
+      "length": 864,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 227,
+      "content_preview": ". Specifying such an interval implies providing the confidence as the estimated probability with whi...",
+      "length": 842,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 228,
+      "content_preview": ". The confidence intervals for $y_{t}$ are then to be calculated in practice to a good approximation...",
+      "length": 852,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 230,
+      "content_preview": "| $N$ | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | $\\infty$ |\n| :--- | :--- | :--- | :--- | :--- | :--- | ...",
+      "length": 688,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 231,
+      "content_preview": "Example 4 An integrated absorption band intensity has been determined as integrated absorption cross...",
+      "length": 607,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 232,
+      "content_preview": "| Roman | Italics | Name | Pronounciation and Latin Equivalent | Notes |\n| :--- | :--- | :--- | :---...",
+      "length": 1305,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 233,
+      "content_preview": "(1) For the Latin equivalent Ae is to be pronounced as the German $\\ddot{\\mathrm{A}}$. The modern Gr...",
+      "length": 772,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 234,
+      "content_preview": ". For instance, the second variant of the lower case theta is sometimes called \"vartheta\" in printin...",
+      "length": 889,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 236,
+      "content_preview": "## 8 INDEX OF SYMBOLS This index lists symbols for physical quantities, units, some selected mathema...",
+      "length": 1189,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 237,
+      "content_preview": "| $a$ | acceleration, 17, 22 | $b^{*}$ | reciprocal lattice vector, 41 |\n| :--- | :--- | :--- | :---...",
+      "length": 3082,
+      "issues": [
+        "Too long",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 238,
+      "content_preview": ", lattice parameter, 41 |\n| a | area per molecule, 63 | $b$ | van der Waals coefficient, 49 |\n| $a$ ...",
+      "length": 129,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 239,
+      "content_preview": ", 31 | b | barn (unit of area), $\\underline{16}$ |\n| $a$ | specific surface area, 63 | b | symmetry ...",
+      "length": 688,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 240,
+      "content_preview": ", 29 |\n| a | year (unit of time), $\\underline{16}$ | B | second virial coefficient, 49 |\n| aq | aque...",
+      "length": 694,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 241,
+      "content_preview": "pressure), |\n| A | integrated absorption coefficient, 37 | | 4, 64, 65 |\n| $A$ | activity (radioacti...",
+      "length": 284,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 242,
+      "content_preview": ", lattice parameter, 41 |\n| A | Einstein coefficient, Einstein transition probability, 38, 40 | $c$ ...",
+      "length": 220,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 243,
+      "content_preview": ", 31 | $c_{1}$ | first radiation constant",
+      "length": 41,
+      "issues": [
+        "Too short",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 244,
+      "content_preview": ", ifc |\n| A | nucleon number, mass number, 27 | $c_{2}$ | second radiation constant",
+      "length": 83,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 245,
+      "content_preview": ", ifc |\n| A | pre-exponential factor, 54, 55 | c | centi (SI prefix), 14 |\n| $A$ | rotational consta...",
+      "length": 102,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 246,
+      "content_preview": ", 29 | c | combustion (subscript), 51, 52 |\n| $A$ | spin-orbit coupling constant",
+      "length": 80,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 247,
+      "content_preview": ", 30 | c | symmetry label, 35 |\n| $A_{\\mathrm{r}}$ | relative atomic mass, 44 | cd | candela (SI uni...",
+      "length": 739,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 248,
+      "content_preview": "| C | capacitance, 18, 24 | $E^{*}$ | space-fixed inversion symmetry operator, 33 |\n| :--- | :--- | ...",
+      "length": 3951,
+      "issues": [
+        "Too long",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 249,
+      "content_preview": ", 29 | E | symmetry label, 34 |\n| C | third virial coefficient, 49 | Ei | exabinary (prefix for bina...",
+      "length": 557,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 250,
+      "content_preview": ", 30 | $f$ | oscillator strength, 38, 40 |\n| d | collision diameter, 55 | $f\\left(c_{x}\\right)$ | ve...",
+      "length": 767,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 251,
+      "content_preview": ", ifc, 59 |\n| dyn | dyne (unit of force), 17 | $F$ | fluence, 37 |\n| | | F | frequency, 31 |\n| D | e...",
+      "length": 265,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 252,
+      "content_preview": ", 30 | $F$ | structure factor, 41 |\n| D | Debye-Waller factor, 41 | $F(c)$ | speed distribution func...",
+      "length": 289,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 253,
+      "content_preview": ", 31 | ${ }^{\\circ} \\mathrm{F}$ | degree Fahrenheit (unit of temperature), |\n| $D_{\\text {T }}$ | th...",
+      "length": 706,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 254,
+      "content_preview": ", 29 |\n| e | energetic (subscript), 36 | g | gas, 48, 51, 52, 61 |\n| e | symmetry label, 34 | g | gr...",
+      "length": 553,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 255,
+      "content_preview": ", ifc, 23 |\n| $E$ | cell potential, 59, 61 | G | integrated (net) absorption cross section, |\n| E | ...",
+      "length": 749,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 256,
+      "content_preview": "| G | gauss (unit of magnetic flux density), $\\underline{19}$ | $k$ | coverage factor, 67, 68 |\n| :-...",
+      "length": 3896,
+      "issues": [
+        "Too long",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 257,
+      "content_preview": ", 28 |\n| Gy | gray (SI unit), $\\underline{17}$ | $k$ | index of lattice planes, 41, 42 |\n| | | $k$ |...",
+      "length": 132,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 258,
+      "content_preview": ", 54-58, 60 |\n| $h$ | coefficient of heat transfer, 64, 65 | $k$ | thermal conductivity, 64 |\n| $h$ ...",
+      "length": 251,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 259,
+      "content_preview": ", 50 |\n| $h, \\hbar$ | Planck constant",
+      "length": 37,
+      "issues": [
+        "Too short",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 260,
+      "content_preview": "( $\\hbar=h / 2 \\pi$ ), $\\underline{\\mathrm{ifc}}, 6,11$, 13, 15-17, 19, 25-29, 31-33, 38, 40, 41, 43...",
+      "length": 796,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 261,
+      "content_preview": ", 7, 50, 52 |\n| H | Heaviside function, 9, 43 | $K$ | exchange integral, 26 |\n| Hz | hertz (SI unit)...",
+      "length": 198,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 262,
+      "content_preview": ", 56 |\n| $i$ | inversion symmetry operator, 34 | $K_{\\mathrm{AB}}$ | |\n| i | square root of $-1,7,25...",
+      "length": 155,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 263,
+      "content_preview": ", 31 |\n| id | ideal (superscript), 51 | K | |\n| in | inch (unit of length), $\\underline{16}$ | | kel...",
+      "length": 979,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 264,
+      "content_preview": ", ifc, 6, 44 |\n| $J$ | angular momentum, 17, 33 | $L$ | angular momentum quantum number, 33, 34 |\n| ...",
+      "length": 519,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 265,
+      "content_preview": ", 31 | L | |\n| $k$ | joule (SI unit), 3, 4, 6, 11-13, 15, 17-19, 23-25, 27, 28, 31, 32, 36, 37, 41, ...",
+      "length": 425,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 266,
+      "content_preview": ", ifc, 11, 43, 55, 56 | | 44, 45, 49, 63, 64, 67, 68 |\n| $k$ | coefficient of heat transfer, 64 | $m...",
+      "length": 290,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 267,
+      "content_preview": "| $m$ | order of reaction, 54 | $p$ | electric dipole moment, 18, 20, 24, 27, 28 |\n| :--- | :--- | :...",
+      "length": 3681,
+      "issues": [
+        "Too long",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 268,
+      "content_preview": ", ifc, 44 | $p$ | momentum, 23, 25, 43 |\n| $m_{\\mathrm{e}}$ | | $p$ | fractional population, 37, 43 ...",
+      "length": 1529,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 269,
+      "content_preview": ", ifc, 44 | $P$ | (volume) polarization, 19, 20 |\n| $M_{\\mathrm{r}}$ | relative molecular mass, 44 |...",
+      "length": 1559,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 270,
+      "content_preview": ", ifc, 6, 11, 15, 39, | $Q$ | electric charge, 18, 20, 24, 59, 60 |\n| | 43, 44, 55, 57 | $Q$ | heat,...",
+      "length": 1406,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 271,
+      "content_preview": "| $r$ | position vector, 20, 22, 24, 41, 43 | Sh | Sherwood number, 65 |\n| :--- | :--- | :--- | :---...",
+      "length": 3669,
+      "issues": [
+        "Too long",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 272,
+      "content_preview": ", ifc, 5, 43, 48-52, 55, | $T$ | kinetic energy, 12, 23, 25 |\n| | 56, 59-61 | $T$ | period, characte...",
+      "length": 455,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 273,
+      "content_preview": ", ifc, 27 | $T$ | transmittance, 37 |\n| $R$ | thermal resistance, 64 | T | tera (SI prefix), 13 |\n| ...",
+      "length": 2955,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 274,
+      "content_preview": "| $V_{\\mathrm{m}}$ | molar volume (ideal gas, 100 kPa , $0^{\\circ} \\mathrm{C}$ ), $\\underline{\\text ...",
+      "length": 3624,
+      "issues": [
+        "Too long",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 275,
+      "content_preview": ", $\\underline{\\text { ifc, }} 13$ optical rotatory power, 38 |\n| $W$ | degeneracy, statistical weigh...",
+      "length": 1069,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 276,
+      "content_preview": ", 29 | $\\beta$ | phase, 48, 59 |\n| $\\bar{X}$ | molar quantity, 49 | $\\gamma$ | hyper-polarizability,...",
+      "length": 1111,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 277,
+      "content_preview": ", 30 |\n| | frequency factor, 55 | $\\delta$ | chemical shift, 32 |\n| $z$ | cylindrical coordinate, 22...",
+      "length": 354,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 278,
+      "content_preview": ", 30 |\n| $Z$ | collision density, collision number, 55 | $\\Delta$ | change in extensive quantity, 50...",
+      "length": 776,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 279,
+      "content_preview": "| $\\varepsilon$ | molar decadic absorption coefficient, 4, 38, 39 | $\\mu \\mu$ | Joule-Thomson coeffi...",
+      "length": 3649,
+      "issues": [
+        "Too long",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 280,
+      "content_preview": ", ifc, 13, 18, 20, 24, 38 | $\\tilde{\\mu}$ | viscosity, 23 |\n| $\\varepsilon$ | Levi-Civita symbol, 9 ...",
+      "length": 355,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 281,
+      "content_preview": ", 29, 33 | $\\mu$ | micro (SI prefix), 14 |\n| $\\zeta$ | electrokinetic potential, 60 | $\\mu$ | micron...",
+      "length": 2028,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 282,
+      "content_preview": ", 28 | $\\rho$ | cylindrical coordinate, 22 |\n| $\\lambda$ | molar conductivity of an ion, 48, 60 | $\\...",
+      "length": 1186,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 283,
+      "content_preview": "| $\\sigma$ | density operator, 43 | $\\omega$ | degeneracy, statistical weight, 43 |\n| :--- | :--- | ...",
+      "length": 2396,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 284,
+      "content_preview": ", 32 | | |\n| $\\sigma$ | spin quantum number (component), 33 | $\\Omega$ | angular momentum quantum |\n...",
+      "length": 138,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 285,
+      "content_preview": ", 37 | | number (component), 33, 34 |\n| $\\sigma$ | surface tension, 23, 63 | $\\Omega$ | nutation ang...",
+      "length": 867,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 286,
+      "content_preview": "| $\\sigma$ | surface tension, 23, 63 | $\\Omega$ | nutation angular frequency, 31 |\n| $\\sigma$ | symm...",
+      "length": 871,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 287,
+      "content_preview": "| $\\sigma$ | symmetry number, 43 | $\\Omega$ | partition function, 43 |\n| $\\sigma$ | symmetry label, ...",
+      "length": 873,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 288,
+      "content_preview": "| $\\sigma$ | symmetry label, 35 | $\\Omega$ | solid angle, 22 |\n| | | $\\Omega$ | volume in phase spac...",
+      "length": 889,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 289,
+      "content_preview": "| | | $\\Omega$ | volume in phase space, 43 |\n| $\\Sigma$ | spin quantum number (component), $33,34 \\O...",
+      "length": 863,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 290,
+      "content_preview": "| $\\Sigma$ | spin quantum number (component), $33,34 \\Omega$ | | ohm, $\\underline{18}$ |\n| $\\Sigma$ ...",
+      "length": 856,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 291,
+      "content_preview": "| $\\Sigma$ | summation sign, 8, 23, 26, 29, 37, 38, $40,41,43-45,51,54,59-61,67,68$ | | |\n| $\\tau$ |...",
+      "length": 861,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 292,
+      "content_preview": "| $\\tau$ | characteristic time interval, relaxation time, 22, 55 | | |\n| $\\tau$ | correlation time, ...",
+      "length": 883,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 293,
+      "content_preview": "| $\\tau$ | correlation time, 32 | | |\n| $\\tau$ | mean life, lifetime, 55, 56 | | |\n| $\\tau$ | shear ...",
+      "length": 882,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 294,
+      "content_preview": "| $\\tau$ | shear stress, 23, 64 | | |\n| $\\tau$ | transmittance, 37 | | |\n| $\\varphi$ | fluidity, 23 ...",
+      "length": 897,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 295,
+      "content_preview": "| $\\tau$ | transmittance, 37 | | |\n| $\\varphi$ | fluidity, 23 | | |\n| $\\varphi$ | plane angle, 22 | ...",
+      "length": 898,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 296,
+      "content_preview": "| $\\varphi$ | plane angle, 22 | | |\n| $\\varphi$ | spherical coordinate, 22 | | |\n| $\\phi$ | electric...",
+      "length": 883,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 297,
+      "content_preview": "| $\\phi$ | electric potential, 18, 20, 24 | | |\n| $\\phi$ | fugacity coefficient, 50 | | |\n| $\\phi$ |...",
+      "length": 864,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 298,
+      "content_preview": "| $\\phi$ | fugacity coefficient, 50 | | |\n| $\\phi$ | inner electric potential, 59 | | |\n| $\\phi$ | m...",
+      "length": 884,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 299,
+      "content_preview": "| $\\phi$ | inner electric potential, 59 | | |\n| $\\phi$ | molecular orbital, 26 | | |\n| $\\phi$ | quan...",
+      "length": 880,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 300,
+      "content_preview": "| $\\phi$ | molecular orbital, 26 | | |\n| $\\phi$ | quantum yield, 56, 57 | | |\n| $\\phi$ | spherical p...",
+      "length": 876,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 301,
+      "content_preview": "| $\\phi$ | quantum yield, 56, 57 | | |\n| $\\phi$ | spherical polar coordinate, 25 | | |\n| $\\phi$ | vo...",
+      "length": 897,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 302,
+      "content_preview": "| $\\phi$ | volume fraction, 44 | | |\n| $\\phi$ | wavefunction, 25, 43 | | |\n| $\\Phi$ | configuration ...",
+      "length": 870,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 303,
+      "content_preview": "| $\\omega_{\\mathrm{D}}$ | Debye angular frequency, 41 | | |\n ## Special symbols - degree (unit of ar...",
+      "length": 871,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 304,
+      "content_preview": "## 9 SUBJECT INDEX When more than one page reference is given, bold print is used to indicate the ge...",
+      "length": 1178,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 305,
+      "content_preview": "for an, 50 action, 13 au of, 17 activated complex (superscript), 51 activation standard enthalpy of,...",
+      "length": 1678,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 306,
+      "content_preview": ", 33 angular momentum operator, 25, 33 symbol of, 33 angular momentum quantum number, 33 angular rec...",
+      "length": 170,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 307,
+      "content_preview": "vibrational, 29 anode, 61 anodic partial current, 60 anticommutator, 25 apparent (superscript), 51 a...",
+      "length": 617,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 308,
+      "content_preview": ", $\\underline{\\text { ifc, }} 44$ atomic mass unit unified, ifc, 6, 12, 16, 44 atomic number, 27, 27...",
+      "length": 575,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 309,
+      "content_preview": ", ifc, 2, 6, 11, 15, 43, 44, 48, 55 Avogadro number, 44 axis of quantization, 33 azimuthal quantum n...",
+      "length": 614,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 310,
+      "content_preview": ", ifc, 11, 43 bond length equilibrium, 13 Bragg angle, 41 Bragg reflection, 42 branches (rotational ...",
+      "length": 887,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 311,
+      "content_preview": ", 30 centrifugation, 63 CGPM, viii cgs unit, 13, 16-17 chain-reaction mechanism, 57 characteristic D...",
+      "length": 558,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 312,
+      "content_preview": ", 45 bimolecular elementary reaction, 58 elementary reaction, 57, 58 general, 45 stoichiometric, 47,...",
+      "length": 190,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 313,
+      "content_preview": ", 45-47 chemical kinetics, 54, 57 chemical potential, 3, 4, 49, 52 standard, 49, 52, 53 chemical rea...",
+      "length": 126,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 314,
+      "content_preview": "for, 47 transition state theory, 55 chemical shift, 32 chemical substance, 47 chemical symbol for el...",
+      "length": 2057,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 315,
+      "content_preview": "atomic mass, $\\underline{\\text { ifc, }} 44$ Avogadro, ifc, 2, 6, 11, 15, 43, 44, 48, 55 Boltzmann, ...",
+      "length": 1125,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 316,
+      "content_preview": ", 29 Coriolis $\\zeta$-constant",
+      "length": 30,
+      "issues": [
+        "Too short",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 317,
+      "content_preview": ", 29, 33 correlation time, 32 coulomb, 18 Coulomb field central, 27 Coulomb integral, 26 Coulomb's m...",
+      "length": 128,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 318,
+      "content_preview": "Coriolis, 29 dipolar, 31 hyperfine, 31 nuclear quadrupole, 32 nuclear spin-spin, 31 quadrupole, 31, ...",
+      "length": 1242,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 319,
+      "content_preview": ", 28 decay rate constant",
+      "length": 24,
+      "issues": [
+        "Too short",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 320,
+      "content_preview": ", 28 decay time, 55 deci, 14 decimal marker, 7 decimal multiple of units, 4,14 decimal sign, 7 decim...",
+      "length": 1072,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 321,
+      "content_preview": ", 31 dipole, 20, 24 magnetic, 20 dipole moment, 24, 28, 31 electric, 13, 18, 24, 27 magnetic, 13, 19...",
+      "length": 783,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 322,
+      "content_preview": ", 29 effective magnetic flux density, 32 effusion rate of, 64 eigenvalue equation",
+      "length": 81,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 323,
+      "content_preview": "angular momentum, 33 einstein, 57 Einstein coefficient, 38 Einstein transition probability, 39 elast...",
+      "length": 162,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 324,
+      "content_preview": ", ifc, 24 electric current, $2,11,18,24,60$ electric current density, 24, 60 electric dipole moment,...",
+      "length": 3077,
+      "issues": [
+        "Too long",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 325,
+      "content_preview": ", 48 mass of, 44 entropy, 2, 49 equilibrium (maximum), 43 molar, 48 standard reaction, 50 statistica...",
+      "length": 240,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 326,
+      "content_preview": "stoichiometric, $45, \\mathbf{4 7 , 5 1 , 5 4 , 5 8}$ equation",
+      "length": 61,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 327,
+      "content_preview": "s of electromagnetic theory, 20 equilibrium, 47, 50, 61 thermal, 37 equilibrium (maximum) entropy, 4...",
+      "length": 150,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 328,
+      "content_preview": ", 50 standard, 52 thermodynamic, 50 equilibrium constant",
+      "length": 56,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 329,
+      "content_preview": "(acid dissociation), 50 equilibrium constant",
+      "length": 44,
+      "issues": [
+        "Too short",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 330,
+      "content_preview": "(base hydrolysis), 50 equilibrium constant",
+      "length": 42,
+      "issues": [
+        "Too short",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 331,
+      "content_preview": "(concentration basis), 50 equilibrium constant",
+      "length": 46,
+      "issues": [
+        "Too short",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 332,
+      "content_preview": "(dissolution), 50 equilibrium constant",
+      "length": 38,
+      "issues": [
+        "Too short",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 333,
+      "content_preview": "(fugacity basis), 50 equilibrium constant",
+      "length": 41,
+      "issues": [
+        "Too short",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 334,
+      "content_preview": "(molality basis), 50 equilibrium constant",
+      "length": 41,
+      "issues": [
+        "Too short",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 335,
+      "content_preview": "(pressure basis), 50 equilibrium constant",
+      "length": 41,
+      "issues": [
+        "Too short",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 336,
+      "content_preview": "(water dissociation), 50 equilibrium distance, 30 interatomic, 30 equilibrium electrode potential, 6...",
+      "length": 1383,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 337,
+      "content_preview": ", ifc, 59 Faraday induction law, 20 femto, 14 Fermi energy, 41 field electric, 13 magnetic, 19, 32 f...",
+      "length": 244,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 338,
+      "content_preview": ", ifc, 13 first-order kinetics generalized, 56 first-order rate constant",
+      "length": 72,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 339,
+      "content_preview": ", 56, 56 first-order reaction, 60 first radiation constant",
+      "length": 58,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 340,
+      "content_preview": ", ifc flow, 64 flow rate, 64 fluence, 37 fluence rate, 37 fluid phase, 48 fluidity, 23 fluorescence,...",
+      "length": 130,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 341,
+      "content_preview": ", 56 flux, 64 heat, 64 magnetic, 19, 24 flux density, 60, 64 (magnetic), 31 effective magnetic, 32 h...",
+      "length": 399,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 342,
+      "content_preview": ", 46, 47 chemical, 45-47 formula",
+      "length": 32,
+      "issues": [
+        "Too short",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 343,
+      "content_preview": "entity, 48 formula",
+      "length": 18,
+      "issues": [
+        "Too short",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 344,
+      "content_preview": "unit, 47, 59 fraction amount, 44, 50, 52, 53 amount-of-substance, 44 mass, 44 mole, 4, 44 volume, 44...",
+      "length": 613,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 345,
+      "content_preview": ", 6,13 fundamental translation vector, 41 angular, 41 fundamental vibration, 29 fundamental wavenumb...",
+      "length": 339,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 346,
+      "content_preview": ", 43 molar, 43 gas mixture, 52 gas phase, 48, 52 gauss, 19, $\\underline{19}$ Gauss law, 20 Gaussian,...",
+      "length": 129,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 347,
+      "content_preview": ", 45 general chemistry, 44-48 general rules for symbol, 3 general wavefunction, 26 generalized coord...",
+      "length": 542,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 348,
+      "content_preview": ", ifc gray, $\\underline{17}$ Greek alphabet, 76 Greek letter, 6, 34, 48 ground electronic state, 35 ...",
+      "length": 668,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 349,
+      "content_preview": "pressure), 3, 4, 49 specific, 4, 65 heat capacity (constant",
+      "length": 59,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 350,
+      "content_preview": "volume), 49 heat flux, 64 heat flux density, 64 heat transfer coefficient of, 64, 65 Heaviside funct...",
+      "length": 189,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 351,
+      "content_preview": ", 50, 50 Hermitian conjugate, 25 hermitian conjugate, 9 hertz, 4 high energy, 36 high pressure limit...",
+      "length": 254,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 352,
+      "content_preview": ", 31 hyperfine coupling Hamiltonian, 31 ideal (superscript), 51 ideal gas, 39, 52, 56 identity opera...",
+      "length": 1847,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 353,
+      "content_preview": ", ifc joule, 4, 12 Joule-Thomson coefficient, 49 katal, 58 kelvin, 11, 17 kibi, 14 kilo, 14 kilobina...",
+      "length": 595,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 354,
+      "content_preview": ", 41 lattice direction, 42 lattice parameter, 41 lattice plane spacing, 41 lattice vector, 41 angula...",
+      "length": 1338,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 355,
+      "content_preview": ", ifc, 24 magnetic dipole, 20 magnetic dipole moment, 13, 19, 24, 27 atomic unit of, 13 magnetic fie...",
+      "length": 849,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 356,
+      "content_preview": "atomic, 44 molar, 44 mass density, 4, 23, 38, 47 mass fraction, 44 mass number, 27, 45, 46 mass of a...",
+      "length": 320,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 357,
+      "content_preview": ", 5, 7 mathematical function, 7 mathematical operator, 5, 8 symbol of, 5 mathematical symbol, 5, 7-9...",
+      "length": 410,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 358,
+      "content_preview": ", 56 matrix notation, 35 maxwell, 19 Maxwell equation",
+      "length": 53,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 359,
+      "content_preview": "s, $\\underline{20}$ mean, 67 standard deviation of the, 67 mean ionic activity, 59 mean ionic activi...",
+      "length": 677,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 360,
+      "content_preview": ", 56, 56 micro, 14 microcanonical ensemble, 43 microgram, 6 micromolar, 45 micron, $\\underline{16}$ ...",
+      "length": 960,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 361,
+      "content_preview": ", ifc, 43 molar Gibbs energy partial, 4, 59 molar magnetic susceptibility, 19, 24 molar mass, 44, 48...",
+      "length": 133,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 362,
+      "content_preview": ", ifc, 44 molar Napierian absorption coefficient, 38 molar optical rotatory power, 38, 38 molar quan...",
+      "length": 1190,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 363,
+      "content_preview": ", 60 net absorption coefficient, 37 net absorption cross section, 37 net forward reaction, 47 net in...",
+      "length": 260,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 364,
+      "content_preview": "of gravitation, $\\underline{\\text { ifc }}$ NMR, 32 nomenclature, 6 biochemical, 6 inorganic, 6 macr...",
+      "length": 463,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 365,
+      "content_preview": ", 32 nuclear quadrupole interaction energy tensor, 28 nuclear quadrupole moment, 27, 31 nuclear spin...",
+      "length": 188,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 366,
+      "content_preview": "reduced, 31 nucleon number, 27, 46 nuclide, 46 isobaric, 46 isotopic, 46 number, 6, 22, 28, 54 atomi...",
+      "length": 2170,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 367,
+      "content_preview": ", 60 oxidation state, 46 parameter energy, 26 parity, 34 parity operator, 34 partial molar, 49 parti...",
+      "length": 867,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 368,
+      "content_preview": "fundamental, 6, 13 physical quantity, $\\mathbf{1}, 2,6,12,15,16$ extensive, 64 intensive, 64 name of...",
+      "length": 279,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 369,
+      "content_preview": ", ifc, 6, 11, 13 plane angle, 16, 22, 38 plane of polarization, 38 plane of rotation, 22 point charg...",
+      "length": 1174,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 370,
+      "content_preview": ", 57 prefix (symbol), 14 pressure, 4, 17, 23, 39, 44, 64 atmospheric, 49 partial, 3, 44, 54 standard...",
+      "length": 847,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 371,
+      "content_preview": ", 31, 32 quadrupole interaction energy tensor, 28 nuclear, 28 quadrupole moment electric, 13, 18 mol...",
+      "length": 1099,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 372,
+      "content_preview": "rate constant",
+      "length": 13,
+      "issues": [
+        "Too short",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 373,
+      "content_preview": ", 54, 55, 58 first-order, 56, 56 fluorescence, 56, 57 oxidation, 60 predissociation, 57 reduction, 6...",
+      "length": 115,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 374,
+      "content_preview": "of fluorescence, 57 rate constant",
+      "length": 33,
+      "issues": [
+        "Too short",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 375,
+      "content_preview": "of unimolecular reaction (high pressure), 54 rate constant",
+      "length": 58,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 376,
+      "content_preview": "of unimolecular reaction (low pressure), 54 rate equation",
+      "length": 57,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 377,
+      "content_preview": ", 56 rate law, 54, 58, 58 rate of change of quantity, 54 rate of concentration change, 54 rate of co...",
+      "length": 656,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 378,
+      "content_preview": ", 47, 52, 54, 58 reaction in general (subscript), 50, 51 reaction order, 54, 56, 60 reaction quantit...",
+      "length": 343,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 379,
+      "content_preview": ", 31 reduced limiting sedimentation coefficient, 63 reduced mass, 6, 23, 55 reduced nuclear spin-spi...",
+      "length": 119,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 380,
+      "content_preview": ", 31 reduction rate constant",
+      "length": 28,
+      "issues": [
+        "Too short",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 381,
+      "content_preview": ", 60 reference state, 52 reference state (of an element), 53 reflectance, 37 reflection, 37, 39 refl...",
+      "length": 966,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 382,
+      "content_preview": ", 29 rotational constant",
+      "length": 24,
+      "issues": [
+        "Too short",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 383,
+      "content_preview": "(in frequency), 29 rotational constant",
+      "length": 38,
+      "issues": [
+        "Too short",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 384,
+      "content_preview": "(in wavenumber), 29 rotational Hamiltonian, 30 rotational state, 33, 47 rotational transition, 35 ro...",
+      "length": 185,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 385,
+      "content_preview": ", ifc, $\\underline{17}$ scalar product, 9 scattering, 37, 39 scattering factor atomic, 41 scattering...",
+      "length": 226,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 386,
+      "content_preview": ", ifc second-rank tensor, 3 sedimentation speed of, 63 sedimentation coefficient, 63, 63 reduced lim...",
+      "length": 318,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 387,
+      "content_preview": ", 32 shielding tensor, 32 SI, 2, 11 SI base unit, 2, 11, 14 symbol for, 11 SI derived unit, 14 SI pr...",
+      "length": 711,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 388,
+      "content_preview": "pressure), 4, 65 specific optical rotatory power, 38, 38 specific quantity, 4, 49 specific rotation,...",
+      "length": 837,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 389,
+      "content_preview": ", 30 spin orbital, 26 molecular, 26 spin-rotation coupling constant",
+      "length": 67,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 390,
+      "content_preview": ", 31 spin-spin coupling constant",
+      "length": 32,
+      "issues": [
+        "Too short",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 391,
+      "content_preview": "nuclear, 31 reduced nuclear, 31 spin statistical weight, 43 spin wavefunction, 25 electron, 25 spont...",
+      "length": 589,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 392,
+      "content_preview": ", 52 standard Gibbs energy, 59 standard Gibbs energy of activation, 56 standard hydrogen electrode (...",
+      "length": 1015,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 393,
+      "content_preview": ", ifc, 37 stepwise mechanism, 57 steradian, 22 stimulated emission, 38 Stockholm convention, 61 stoi...",
+      "length": 128,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 394,
+      "content_preview": ", 51, 58 stoichiometric equation",
+      "length": 32,
+      "issues": [
+        "Too short",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 395,
+      "content_preview": ", $45, \\mathbf{4 7}, 51,54,58$ stoichiometric number, 45, 45, 47, 51, 52, 59, 60 stoichiometric reac...",
+      "length": 113,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 396,
+      "content_preview": ", 51 stoichiometry, 58 strain bulk, 23 linear, 23 shear, 23 volume, 23 stress normal, 23 shear, 23 s...",
+      "length": 1868,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 397,
+      "content_preview": "vibrational, 29 term symbol, 35 electronic, 46 term symbol (atomic state), 34 term symbol (molecular...",
+      "length": 440,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 398,
+      "content_preview": ", 50 thermodynamic temperature, 2, 11, $\\underline{17}$, 65 thermodynamics chemical, 49-53 statistic...",
+      "length": 2509,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 399,
+      "content_preview": ", 29 vibrational coordinate dimensionless, 30 internal, 30 mass adjusted, 30 vibrational displacemen...",
+      "length": 315,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 400,
+      "content_preview": ", 29 vibrational transition, 35 vibronic transition, 35 virial coefficient, 49 viscosity, 64, 65 bul...",
+      "length": 459,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 401,
+      "content_preview": ", ifc watt, $\\underline{17}$ wavefunction, 25, 26 general, 26 hydrogen-like, 25 normalized, 25 spin,...",
+      "length": 754,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 402,
+      "content_preview": "## PRESSURE CONVERSION FACTORS \n| | Pa | kPa | bar | atm | Torr | psi |\n| :--- | :--- | :--- | :--- ...",
+      "length": 3461,
+      "issues": [
+        "Too long",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 403,
+      "content_preview": "| | Pa | kPa | bar | atm | Torr | psi |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| 1 Pa | ...",
+      "length": 850,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 404,
+      "content_preview": "Examples of the use of this table: $$ \\begin{aligned} & 1 \\text { bar } \\approx 0.986923 \\mathrm{~at...",
+      "length": 305,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 405,
+      "content_preview": "| $E=h \\nu=h c \\tilde{\\nu}=k T ; E_{\\mathrm{m}}=N_{\\mathrm{A}} E$ | | | | | | | | | | |\n| :--- | :--...",
+      "length": 2004,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 406,
+      "content_preview": "The symbol $\\widehat{=}$ should be read as meaning 'approximately corresponding to' or 'is approxima...",
+      "length": 889,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 407,
+      "content_preview": ". The conversion from kJ to kcal is exact by definition of the thermochemical kcal. The values in th...",
+      "length": 823,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 408,
+      "content_preview": ". The values in this table have been obtained from the constants on the inside front cover page. The...",
+      "length": 864,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 409,
+      "content_preview": ". The last digit is given but may not be significant. Examples of the use of this table: Examples of...",
+      "length": 885,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 410,
+      "content_preview": ".17 \\mathrm{~cm}^{-1} \\\\ & 1 \\mathrm{eV} \\widehat{=} 96.48533 \\mathrm{~kJ} \\mathrm{~mol}^{-1} \\end{a...",
+      "length": 892,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 411,
+      "content_preview": ".62607015 \\times 10^{-34} \\mathrm{~J} \\mathrm{~s}} \\widehat{=} 1.509190 \\times 10^{15} \\mathrm{~s}^{...",
+      "length": 884,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 412,
+      "content_preview": ".509190 \\times 10^{9} \\mathrm{MHz}$ $\\left(1 \\mathrm{~cm}^{-1}\\right) h c\\left(\\frac{e}{e}\\right) \\w...",
+      "length": 853,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 413,
+      "content_preview": ".986445857 \\times 10^{-25} \\mathrm{~J}\\right) \\times 10^{2} e}{1.602176634 \\times 10^{-19} \\mathrm{C...",
+      "length": 821,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 414,
+      "content_preview": "## Quantities, Units and Symbols in Physical Chemistry 4th Edition, Abridged Version ## INTERNATIONA...",
+      "length": 2085,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 415,
+      "content_preview": "s used as atomic units ..... 12 2.5 SI prefixes and prefixes for binary multiples ..... 14 3 CONVERS...",
+      "length": 235,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 416,
+      "content_preview": "s of electromagnetic theory between the ISQ (SI) and Gaussian forms ..... 20 4 TABLES OF PHYSICAL QU...",
+      "length": 913,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 417,
+      "content_preview": "s linking $A_{f i}, G_{f i}$ and $M_{f i}$ as well as $f_{f i}$ ..... 40 4.8 Solid state ..... 41 4....",
+      "length": 1149,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 418,
+      "content_preview": "S inside front cover IUPAC PERIODIC TABLE OF THE ELEMENTS inside back cover",
+      "length": 75,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 419,
+      "content_preview": "## 1 PHYSICAL QUANTITIES AND UNITS ### 1.1 PHYSICAL QUANTITIES AND QUANTITY CALCULUS The value of a ...",
+      "length": 933,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 420,
+      "content_preview": "(2) follows at once when we treat the units by the rules of algebra and recognize the identity of 1 ...",
+      "length": 140,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 421,
+      "content_preview": "(3). The wavelength may equally well be expressed in the form $$ \\lambda / \\mathrm{m}=5.896 \\times 1...",
+      "length": 538,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 422,
+      "content_preview": "s (4). ## Example $$ \\begin{aligned} \\ln (p / \\mathrm{MPa})= & a+b / T= \\\\ & a+b^{\\prime}\\left(10^{3...",
+      "length": 667,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 423,
+      "content_preview": "| $T / \\mathrm{K}$ | $10^{3} \\mathrm{~K} / T$ | $p / \\mathrm{MPa}$ | $\\ln (p / \\mathrm{MPa})$ |\n| :-...",
+      "length": 244,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 424,
+      "content_preview": "![](https://cdn.mathpix.com/cropped/2025_08_20_b078dcffb085ad6e6c18g-01.jpg?height=492&width=715&top...",
+      "length": 278,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 425,
+      "content_preview": "s between numerical values depend on the choice of units, whereas equation",
+      "length": 74,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 426,
+      "content_preview": "s between quantities have the advantage of being independent of this choice. The method described he...",
+      "length": 1985,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 427,
+      "content_preview": "| Base quantity | Symbol for quantity | Symbol for dimension |\n| :--- | :--- | :--- |\n| length | $l$...",
+      "length": 298,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 428,
+      "content_preview": "All other quantities are called derived quantities and are regarded as having dimensions derived alg...",
+      "length": 870,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 429,
+      "content_preview": "(see Section 4.10, p. 44). The SI unit of amount of substance is the mole. \"Amount of substance\" is ...",
+      "length": 1955,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 430,
+      "content_preview": "| Examples | | $C_{p}$ | for heat capacity at constant pressure |\n| :--- | :--- | :--- | :--- |\n| | ...",
+      "length": 389,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 431,
+      "content_preview": "pressure |\n| :--- | :--- | :--- | :--- |\n| | | $p_{i}$ | for partial pressure of the $i$ th substanc...",
+      "length": 3686,
+      "issues": [
+        "Too long",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 432,
+      "content_preview": "pressure, $C_{p}$, and specific heat capacity at constant",
+      "length": 57,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 433,
+      "content_preview": "pressure, $c_{p}=C_{p} / m$ ISO [5.a] and the Chemistry and Human Health Division of IUPAC recommend...",
+      "length": 2213,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 434,
+      "content_preview": "\", etc., as well as their recommended symbols involving the letter \"M\" or \"m\" as main character or s...",
+      "length": 2485,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 435,
+      "content_preview": "s. The following summary is intended to help in the correct use of italic fonts in preparing manuscr...",
+      "length": 646,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 436,
+      "content_preview": "s, or labels, are roman. Sometimes there may seem to be doubt as to whether a symbol represents a qu...",
+      "length": 2615,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 437,
+      "content_preview": "s are always regarded as quantities subject to measurement (even though they are not considered to b...",
+      "length": 198,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 438,
+      "content_preview": "s are used as though they were units, but they are still given italic symbols. An example is the har...",
+      "length": 506,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 439,
+      "content_preview": ", $N_{\\mathrm{A}}$ or $L$ for the Avogadro constant",
+      "length": 51,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 440,
+      "content_preview": ", $e$ for the elementary charge, $a_{0}$ for the Bohr radius, etc. The electronvolt $1 \\mathrm{eV}=e...",
+      "length": 3401,
+      "issues": [
+        "Too long",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 441,
+      "content_preview": "s (e.g. e, $\\pi, \\mathrm{i}=\\sqrt{-1}$ ) shall be printed in roman (upright) type, but letter symbol...",
+      "length": 133,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 442,
+      "content_preview": "s (e.g. quantum numbers) should be printed in italic (sloping) type, similar to physical quantities....",
+      "length": 577,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 443,
+      "content_preview": ". 4. Symbols for specific mathematical functions and operators (e.g. $\\operatorname{lb}, \\ln , \\lg ^...",
+      "length": 882,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 444,
+      "content_preview": ".g. $\\operatorname{lb}, \\ln , \\lg ^{1}$, $\\exp$, sin, cos, $d$, $\\delta, \\Delta, \\boldsymbol{\\nabla}...",
+      "length": 859,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 445,
+      "content_preview": "| Description | Symbol | Notes |\n| :--- | :--- | :--- |\n| signs and symbols | | |\n| equal to | $=$ |...",
+      "length": 2009,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 447,
+      "content_preview": "| Description | Symbol |\n| :--- | :--- |\n| Levi-Civita symbol | $\\varepsilon_{i j k}=\\left\\{\\begin{a...",
+      "length": 3170,
+      "issues": [
+        "Too long",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 448,
+      "content_preview": "## A discussion on units (paraphrased parody after Umberto Eco 'Il Nome della Rosa' - 'The Name of t...",
+      "length": 848,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 449,
+      "content_preview": ".' 'How much is a tablet?' 'Four square trabucci, of course'. 'How much are they?' 'Thirty six squar...",
+      "length": 643,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 450,
+      "content_preview": ". 'How much are they?' 'Thirty six square feet is a square trabucco. Or, if you like, eight hundred ...",
+      "length": 859,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 451,
+      "content_preview": ". Or, if you like, eight hundred linear trabbucci make a Piedmont mile. A typical family can cultiva...",
+      "length": 876,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 452,
+      "content_preview": ".' 'I hope to understand', said the Hound with some bewilderment, 'Every country has its own measure...",
+      "length": 850,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 453,
+      "content_preview": ". For instance, while the British measure beer by the pint, you measure wine with the boccali.' 'Or ...",
+      "length": 828,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 454,
+      "content_preview": ".' 'Or with the rubbio. Six rubbie make one brenta and eight brente make one bottale. If you like, o...",
+      "length": 820,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 455,
+      "content_preview": ". If you like, one rubbio gives six pints. You should note, however, that our pint is different from...",
+      "length": 887,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 456,
+      "content_preview": ".' 'I think that I get the idea quite clearly', said the Hound with some resignation. 'Yes , indeed'...",
+      "length": 900,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 457,
+      "content_preview": ". Do you wish to know anything else?', he added with a tone that seemed defiant. 'No, thank you, tha...",
+      "length": 828,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 459,
+      "content_preview": "## 2 DEFINITIONS AND SYMBOLS FOR UNITS ### 2.1 THE INTERNATIONAL SYSTEM OF UNITS (SI) The Internatio...",
+      "length": 394,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 460,
+      "content_preview": "s [3]. The SI is the system of units in which the unperturbed ground state hyperfine transition freq...",
+      "length": 269,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 461,
+      "content_preview": "$h$ is $6.62607015 \\times 10^{-34} \\mathrm{~J} \\mathrm{~s}$, the elementary charge $e$ is $1.6021766...",
+      "length": 154,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 462,
+      "content_preview": "$k$ is $1.380649 \\times 10^{-23} \\mathrm{~J} / \\mathrm{K}$, the Avogadro constant",
+      "length": 81,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 463,
+      "content_preview": "$N_{\\mathrm{A}}$ is $6.02214076 \\times 10^{23} \\mathrm{~mol}^{-1}$, the luminous efficacy of monochr...",
+      "length": 249,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 464,
+      "content_preview": "s are also given in the abbreviated list of fundamental constant",
+      "length": 64,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 465,
+      "content_preview": "s in the cover page of this book. In the International System of Units there is only one coherent SI...",
+      "length": 1168,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 466,
+      "content_preview": "| Base quantity | SI base unit | |\n| :--- | :--- | :--- |\n| | Name | Symbol |\n| length | metre | m |...",
+      "length": 299,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 467,
+      "content_preview": "### 2.3 COHERENT UNITS AND CHECKING DIMENSIONS If equation",
+      "length": 58,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 468,
+      "content_preview": "s between numerical values have the same form as equation",
+      "length": 57,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 469,
+      "content_preview": "s between physical quantities, then the system of units defined in terms of base units avoids numeri...",
+      "length": 276,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 470,
+      "content_preview": "$$ T=(1 / 2) m v^{2} $$ but the SI unit of kinetic energy is the joule, defined by the equation",
+      "length": 95,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 471,
+      "content_preview": "$$ \\mathrm{J}=\\mathrm{kg}(\\mathrm{~m} / \\mathrm{s})^{2}=\\mathrm{kg} \\mathrm{~m}^{2} \\mathrm{~s}^{-2}...",
+      "length": 513,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 472,
+      "content_preview": ", then the units may be canceled, leaving an equation",
+      "length": 53,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 473,
+      "content_preview": "between numerical values which is exactly similar (including all numerical factors) to the original ...",
+      "length": 108,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 474,
+      "content_preview": "between the quantities. Checking that the units cancel in this way is sometimes described as checkin...",
+      "length": 132,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 475,
+      "content_preview": ". The use of a coherent system of units is not essential. In particular the use of multiple or submu...",
+      "length": 212,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 476,
+      "content_preview": "S USED AS ATOMIC UNITS Sometimes fundamental physical constant",
+      "length": 62,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 477,
+      "content_preview": "s, or other well defined physical quantities, are used as though they were units in certain speciali...",
+      "length": 881,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 478,
+      "content_preview": "in the SI. The dalton and the unified atomic mass unit are alternative names for the same unit, ther...",
+      "length": 352,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 479,
+      "content_preview": "| Physical quantity | Physical constant | Symbol for unit | Value in SI units | Notes |\n| :--- | :--...",
+      "length": 1530,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 480,
+      "content_preview": "| Symbol for unit | Value in SI units | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| mass | electr...",
+      "length": 308,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 481,
+      "content_preview": "divided by $2 \\pi$ | $\\hbar$ | $=1.054571817 \\ldots \\times 10^{-34} \\mathrm{~J} \\mathrm{~s}$ | 1 |\n|...",
+      "length": 1462,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 482,
+      "content_preview": "$\\alpha ; c /\\left(a_{0} E_{\\mathrm{h}} / \\hbar\\right)=c \\hbar / a_{0} E_{\\mathrm{h}}=\\alpha^{-1}=13...",
+      "length": 253,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 483,
+      "content_preview": "s that are used as though they were units deserve special mention. These are the so-called atomic un...",
+      "length": 409,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 484,
+      "content_preview": "s, and is therefore not exact. The numerical values in the table are rounded from the CODATA compila...",
+      "length": 394,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 485,
+      "content_preview": "s. Many authors make no use of the symbols for the atomic units listed in the tables above, but inst...",
+      "length": 894,
+      "issues": [
+        "Broken equation"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 486,
+      "content_preview": "| Submultiple | Prefix | |\n| :--- | :--- | :--- |\n| | Name | Symbol |\n| $10^{-1}$ | deci | d |\n| $10...",
+      "length": 334,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 487,
+      "content_preview": "| Multiple | Prefix | |\n| :--- | :--- | :--- |\n| | Name | Symbol |\n| $10^{1}$ | deca | da |\n| $10^{2...",
+      "length": 314,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 488,
+      "content_preview": "Prefix symbols shall be printed in roman (upright) type with no space between the prefix and the uni...",
+      "length": 744,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 489,
+      "content_preview": ". ## Examples $1 \\mathrm{~cm}^{3}=\\left(10^{-2} \\mathrm{~m}\\right)^{3}=10^{-6} \\mathrm{~m}^{3}$ A pr...",
+      "length": 747,
+      "issues": [
+        "Broken equation"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 490,
+      "content_preview": "| Multiple | Prefix | | Origin |\n| :--- | :--- | :--- | :--- |\n| | Name | Symbol | |\n| $\\left(2^{10}...",
+      "length": 613,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 491,
+      "content_preview": "## 3 CONVERSION OF UNITS Units of the SI are recommended for use throughout science and technology. ...",
+      "length": 1177,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 492,
+      "content_preview": "s $$ 1 \\text { Torr } \\approx 133.3 \\mathrm{~Pa}, 1 \\mathrm{bar}=10^{5} \\mathrm{~Pa}, \\text { and } ...",
+      "length": 1489,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 493,
+      "content_preview": "s (see cover page) and we have used the relation $1 \\mathrm{~m}=100 \\mathrm{~cm}$, or $1 \\mathrm{~m}...",
+      "length": 174,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 494,
+      "content_preview": "$1 \\mathrm{eV} \\approx 1.6022 \\times 10^{-19} \\mathrm{~J}$, or $1 \\mathrm{aJ} \\approx(1 / 0.16022) \\...",
+      "length": 1170,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 495,
+      "content_preview": "), is not a number, but has the unit $\\mathrm{mol}^{-1}$. ### 3.2 CONVERSION TABLES FOR UNITS The ta...",
+      "length": 681,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 496,
+      "content_preview": "$\\zeta$ which occurs in some of the electromagnetic conversion factors is the exact number 299792458...",
+      "length": 11649,
+      "issues": [
+        "Too long",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 497,
+      "content_preview": "| Name (Unit system) | Symbol | Expressed in SI units | Notes |\n| :--- | :--- | :--- | :--- |\n| leng...",
+      "length": 1447,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 498,
+      "content_preview": "[^0]",
+      "length": 4,
+      "issues": [
+        "Too short",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 499,
+      "content_preview": "| Name (Unit system) | Symbol | Expressed in SI units | Notes |\n| :--- | :--- | :--- | :--- |\n| spee...",
+      "length": 2238,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 500,
+      "content_preview": "[^1]",
+      "length": 4,
+      "issues": [
+        "Too short",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 501,
+      "content_preview": "| Name (Unit system) | Symbol | Expressed in SI units | Notes |\n| :--- | :--- | :--- | :--- |\n| elec...",
+      "length": 2564,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 502,
+      "content_preview": "electric dipole moment, $p, \\mu, \\mathrm{C} \\mathrm{m}=1 \\mathrm{As} \\mathrm{m}$",
+      "length": 80,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 503,
+      "content_preview": "| debye | D | $\\approx 3.3356 \\times 10^{-30} \\mathrm{C} \\mathrm{m}$ |\n| :--- | :--- | :--- |\n| (au)...",
+      "length": 171,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 504,
+      "content_preview": "electric quadrupole moment, $Q_{\\alpha \\beta}, \\Theta_{\\alpha \\beta}, e Q, \\mathrm{C} \\mathrm{m}^{2}...",
+      "length": 894,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 505,
+      "content_preview": ".3356 \\times 10^{-14} \\mathrm{C} \\mathrm{~m}^{2} \\\\ \\text { (au) } & e a_{0}{ }^{2} & \\approx 4.4866...",
+      "length": 895,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 506,
+      "content_preview": "| Name (Unit system) | Symbol | Notes |\n| :--- | :--- | :--- |\n| | electric displacement, $D$, (volu...",
+      "length": 2952,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 507,
+      "content_preview": "[^3] ### 3.3 TRANSFORMATION OF EQUATION",
+      "length": 39,
+      "issues": [
+        "Too short",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 508,
+      "content_preview": "S OF ELECTROMAGNETIC THEORY BETWEEN THE ISQ (SI) AND GAUSSIAN FORMS Transformation of other importan...",
+      "length": 110,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 509,
+      "content_preview": "s of electromagnetic theory are given in the Green Book, $3^{\\text {rd }}$ Edition (2011) [2.c] and ...",
+      "length": 196,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 510,
+      "content_preview": "s that allow writing them using other systems of units, such as the system of atomic units. $$ I S Q...",
+      "length": 2700,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 511,
+      "content_preview": "s: $$ \\begin{array}{ll} \\nabla \\cdot \\boldsymbol{D}=\\rho & \\nabla \\cdot \\boldsymbol{D}^{(\\mathrm{ir}...",
+      "length": 898,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 512,
+      "content_preview": "\\nabla \\cdot \\boldsymbol{D}=\\rho & \\nabla \\cdot \\boldsymbol{D}^{(\\mathrm{ir})}=4 \\pi \\rho \\\\ \\nabla ...",
+      "length": 891,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 513,
+      "content_preview": "\\cdot \\boldsymbol{D}=\\rho & \\nabla \\cdot \\boldsymbol{D}^{(\\mathrm{ir})}=4 \\pi \\rho \\\\ \\nabla \\times ...",
+      "length": 897,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 514,
+      "content_preview": "\\boldsymbol{D}=\\rho & \\nabla \\cdot \\boldsymbol{D}^{(\\mathrm{ir})}=4 \\pi \\rho \\\\ \\nabla \\times \\bolds...",
+      "length": 898,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 515,
+      "content_preview": "\\boldsymbol{D}^{(\\mathrm{ir})}=4 \\pi \\rho \\\\ \\nabla \\times \\boldsymbol{H}-\\partial \\boldsymbol{D} / ...",
+      "length": 897,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 516,
+      "content_preview": "\\pi \\rho \\\\ \\nabla \\times \\boldsymbol{H}-\\partial \\boldsymbol{D} / \\partial t=\\boldsymbol{j} & \\nabl...",
+      "length": 897,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 517,
+      "content_preview": "\\boldsymbol{D} / \\partial t=\\boldsymbol{j} & \\nabla \\times \\boldsymbol{H}^{(\\mathrm{ir})}-\\frac{1}{c...",
+      "length": 897,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 518,
+      "content_preview": "/ \\partial t=\\boldsymbol{j} & \\nabla \\times \\boldsymbol{H}^{(\\mathrm{ir})}-\\frac{1}{c_{0}} \\frac{\\pa...",
+      "length": 898,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 519,
+      "content_preview": "& \\nabla \\times \\boldsymbol{H}^{(\\mathrm{ir})}-\\frac{1}{c_{0}} \\frac{\\partial \\boldsymbol{D}^{(\\math...",
+      "length": 889,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 520,
+      "content_preview": "\\frac{\\partial \\boldsymbol{D}^{(\\mathrm{ir})}}{\\partial t}=\\frac{4 \\pi}{c_{0}} \\boldsymbol{j} \\\\ \\na...",
+      "length": 884,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 521,
+      "content_preview": "\\boldsymbol{D}^{(\\mathrm{ir})}}{\\partial t}=\\frac{4 \\pi}{c_{0}} \\boldsymbol{j} \\\\ \\nabla \\times \\bol...",
+      "length": 899,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 522,
+      "content_preview": "t}=\\frac{4 \\pi}{c_{0}} \\boldsymbol{j} \\\\ \\nabla \\times \\boldsymbol{E}+\\partial \\boldsymbol{B} / \\par...",
+      "length": 876,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 523,
+      "content_preview": ". [^0]: (1) This number refers to the tropical year for the epoch 1900.0. For more details, see [19]...",
+      "length": 839,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 524,
+      "content_preview": ". [^1]: (2) The Rankine temperature, the Celsius temperature $t$, and the Fahrenheit temperature $t_...",
+      "length": 895,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 525,
+      "content_preview": ".15$ (Celsius), $t_{\\mathrm{F}} /{ }^{\\circ} \\mathrm{F}=(9 / 5)\\left(t /{ }^{\\circ} \\mathrm{C}\\right...",
+      "length": 684,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 526,
+      "content_preview": ". (3) See also footnote 2, p. 4. [^2]: (4) $\\zeta$ is the exact number $\\zeta=c_{0} /\\left(\\mathrm{c...",
+      "length": 803,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 527,
+      "content_preview": ". (5) The unit in quotation marks for polarizability ('polarizability volume') may be found in the l...",
+      "length": 871,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 528,
+      "content_preview": ". [^3]: (6) In practice the oersted, Oe, is only used as a unit for $H^{(\\mathrm{ir})}=4 \\pi H$, thu...",
+      "length": 865,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 530,
+      "content_preview": "## 4 TABLES OF PHYSICAL QUANTITIES The following tables contain the internationally recommended name...",
+      "length": 1354,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 531,
+      "content_preview": ", the symbol for the coherent SI unit (without multiple or submultiple prefixes, see Section 2.5, p....",
+      "length": 8749,
+      "issues": [
+        "Too long",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 532,
+      "content_preview": "| Name | Symbols | Definition | SI unit | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| space coord...",
+      "length": 1778,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 533,
+      "content_preview": "(1) $\\boldsymbol{e}_{x}, \\boldsymbol{e}_{y}$, and $\\boldsymbol{e}_{z}$ are unit vectors in the space...",
+      "length": 885,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 534,
+      "content_preview": ". An infinitesimal area may be regarded as a vector $\\boldsymbol{e}_{\\mathrm{n}} \\mathrm{d} A$, wher...",
+      "length": 831,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 535,
+      "content_preview": ". (2) The units radian (rad) and steradian (sr) for plane angle and solid angle are derived. Since t...",
+      "length": 878,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 536,
+      "content_preview": "| Name | Symbol | Definition | SI unit | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| mass | $m$ |...",
+      "length": 2941,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 537,
+      "content_preview": "(1) Usually $\\rho^{\\theta}=\\rho\\left(\\mathrm{H}_{2} \\mathrm{O}, 4^{\\circ} \\mathrm{C}\\right)$. (2) Ot...",
+      "length": 613,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 538,
+      "content_preview": "| Name | Symbol | Definition | SI unit | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| electric cur...",
+      "length": 3372,
+      "issues": [
+        "Too long",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 539,
+      "content_preview": "| $\\varepsilon_{0}$ | $\\varepsilon_{0}=\\mu_{0}{ }^{-1} c_{0}{ }^{-2}$ | $\\mathrm{F} \\mathrm{m}^{-1}$...",
+      "length": 1004,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 540,
+      "content_preview": "| $\\mu_{0}$ | $\\mu_{0} \\approx 4 \\pi \\times 10^{-7} \\mathrm{H} \\mathrm{m}^{-1}$ | $\\mathrm{H} \\mathr...",
+      "length": 10509,
+      "issues": [
+        "Too long",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 541,
+      "content_preview": "| Name | Symbol | Definition | SI unit | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| momentum ope...",
+      "length": 2059,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 542,
+      "content_preview": "(1) The circumflex (or \"hat\"), ${ }^{\\wedge}$, serves to distinguish an operator from an algebraic q...",
+      "length": 439,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 543,
+      "content_preview": "|m|}$ denotes the associated Legendre function of degree $l$ and order $|m| . N_{l|m|}$ is a normali...",
+      "length": 855,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 545,
+      "content_preview": "| Name | Symbol | Definition | Notes |\n| :--- | :--- | :--- | :--- |\n| (atomic) basis function | $\\c...",
+      "length": 1468,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 546,
+      "content_preview": "[^0] ### 4.5 ATOMS AND MOLECULES",
+      "length": 32,
+      "issues": [
+        "Too short",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 547,
+      "content_preview": "| Name | Symbol | Definition | SI unit | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| nucleon numb...",
+      "length": 2107,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 548,
+      "content_preview": "(1) The ionization energy is frequently called the ionization potential ( $I_{\\mathrm{p}}$ ). The el...",
+      "length": 576,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 549,
+      "content_preview": ", $R_{\\infty}=E_{\\mathrm{h}} / 2 h c_{0}$. (5) $E_{\\mathrm{p}}$ is the potential energy of the dipol...",
+      "length": 1762,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 550,
+      "content_preview": "| Name | Symbol | Definition | SI unit | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| electric fie...",
+      "length": 673,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 551,
+      "content_preview": "| $\\lambda, k$ | $\\lambda=A / N_{\\mathrm{B}}$ | $\\mathrm{s}^{-1}$ | 13 |\n (11) The nuclear quadrupol...",
+      "length": 735,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 552,
+      "content_preview": "such as lifetime $\\tau$ and half life $t_{1 / 2}$ can be found in Section 4.12, p. 54 . [^0]: (8) Th...",
+      "length": 1606,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 553,
+      "content_preview": "|\\phi_{i}(\\mu)\\right\\|",
+      "length": 22,
+      "issues": [
+        "Too short",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 554,
+      "content_preview": "$ denotes an anti-symmetrized product of $n$ occupied molecular spin orbitals $\\phi_{i} \\alpha$ and ...",
+      "length": 869,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 555,
+      "content_preview": ". The index $I$ describes the $n$-tuple of indices of occupied spin orbitals. The configuration func...",
+      "length": 781,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 556,
+      "content_preview": ". The configuration function is the wavefunction of the configuration state. (11) $Z_{\\mathrm{A}}$ i...",
+      "length": 900,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 557,
+      "content_preview": ". (12) The definition given here applies to closed-shell systems. (13) The two-electron integrals ar...",
+      "length": 755,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 558,
+      "content_preview": ". (13) The two-electron integrals are written in various shorthand notations: In $J_{i j}=\\langle i ...",
+      "length": 890,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 559,
+      "content_preview": ". In $J_{i j}=\\left(i^{*} i \\mid j^{*} j\\right)$, the first two indices refer to electron 1 and the ...",
+      "length": 709,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 560,
+      "content_preview": ". Usually the functions are real and the stars are omitted. (14) For closed-shell systems, optimized...",
+      "length": 806,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 562,
+      "content_preview": "### 4.6 SPECTROSCOPY This section is based on the recommendations of the ICSU Joint Commission for S...",
+      "length": 1022,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 563,
+      "content_preview": "| Name | Symbol | Definition | SI unit | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| total term |...",
+      "length": 1201,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 564,
+      "content_preview": "| $\\zeta_{r s}^{\\alpha}$ | | 1 | 4 |\n| degeneracy, | $g, d, \\beta$ | | 1 | 5 |\n| harmonic vibration ...",
+      "length": 212,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 565,
+      "content_preview": "| $\\omega_{\\mathrm{e}} x_{\\mathrm{e}} ; x_{r s} ; g_{t t^{\\prime}}$ | | $\\mathrm{m}^{-1}$ | 3 |\n| pr...",
+      "length": 251,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 566,
+      "content_preview": "| $A ; B ; C$ | $A=h / 8 \\pi^{2} I_{A}$ | Hz | 1,2 |\n (1) In spectroscopy the unit $\\mathrm{cm}^{-1}...",
+      "length": 658,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 567,
+      "content_preview": "s are sometimes defined as wavenumber (e.g. $T=E / h c$ ), and sometimes as frequency (e.g. $T=E / h...",
+      "length": 1124,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 568,
+      "content_preview": "is $$ G(v)=\\sum_{r} \\omega_{r}\\left(v_{r}+d_{r} / 2\\right)+\\sum_{r \\leqslant s} x_{r s}\\left(v_{r}+d...",
+      "length": 249,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 569,
+      "content_preview": "is defined with respect to the vibrational ground state, see Section 2.6 in [20]. (4) Frequently the...",
+      "length": 127,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 570,
+      "content_preview": "s $\\xi_{\\alpha}{ }^{v^{\\prime} v}$ with units of $\\mathrm{cm}^{-1}$ are used as effective Hamiltonia...",
+      "length": 110,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 571,
+      "content_preview": "s ( $\\alpha=x, y, z$ ). For two fundamental vibrations with harmonic wavenumbers $\\omega_{r}$ and $\\...",
+      "length": 177,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 572,
+      "content_preview": "( $v_{r}=1$ and $v_{s}=1$ ) $$ \\xi_{\\alpha}{ }^{v^{\\prime} v}=\\widetilde{B}_{\\alpha} \\zeta_{r s}{ }^...",
+      "length": 252,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 573,
+      "content_preview": ". A similar equation",
+      "length": 20,
+      "issues": [
+        "Too short",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 574,
+      "content_preview": "applies with $B_{\\alpha}$ if $\\xi_{\\alpha}{ }^{v^{\\prime} v}$ is defined as a quantity with frequenc...",
+      "length": 495,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 575,
+      "content_preview": "| Name | Symbol | Definition | SI unit | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| asymmetry pa...",
+      "length": 1013,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 576,
+      "content_preview": "| A | $T_{\\mathrm{So}}=A<\\widehat{\\boldsymbol{L}} \\cdot \\widehat{\\boldsymbol{S}}>$ | $\\mathrm{m}^{-1...",
+      "length": 921,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 577,
+      "content_preview": "s (see also [32]). (7) $\\widehat{\\boldsymbol{L}}$ and $\\widehat{\\boldsymbol{S}}$ are electron orbita...",
+      "length": 1201,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 578,
+      "content_preview": "| Name | Symbol | Definition | SI unit | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| gyromagnetic...",
+      "length": 1581,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 579,
+      "content_preview": "| | | | |\n| in liquids | $a, A$ | $\\widehat{H}_{\\mathrm{hfs}} / h=a \\widehat{\\boldsymbol{S}} \\cdot \\...",
+      "length": 272,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 580,
+      "content_preview": "of nucleus A | $C_{\\mathrm{A}}$ | | Hz | 15 |\n| dipolar coupling constant",
+      "length": 73,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 581,
+      "content_preview": "between nuclei A, B | $D_{\\text {AB }}$ | $D_{\\mathrm{AB}}=\\frac{\\mu_{0} \\hbar}{8 \\pi^{2}} \\frac{\\ga...",
+      "length": 390,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 582,
+      "content_preview": "| $K_{\\mathrm{AB}}$ | $K_{\\mathrm{AB}}=\\frac{J_{\\mathrm{AB}}}{h} \\frac{2 \\pi}{\\gamma_{\\mathrm{A}}} \\...",
+      "length": 1314,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 583,
+      "content_preview": "s $a$ are usually quoted in MHz , but they are sometimes quoted in magnetic induction units ( G or T...",
+      "length": 396,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 584,
+      "content_preview": "is a scalar $a$. In solids the coupling is anisotropic, and the coupling constant",
+      "length": 81,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 585,
+      "content_preview": "is a tensor (similarly for the $g$-factor and to the analogous NMR parameters). A convention for the...",
+      "length": 1512,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 586,
+      "content_preview": ". (17) This is for a spin system in the presence of a magnetic flux density $\\boldsymbol{B}_{0}$. (1...",
+      "length": 379,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 587,
+      "content_preview": "is $\\chi=e q_{z z} Q / h$. \n| Name | Symbol | Definition | SI unit | Notes |\n| :--- | :--- | :--- | ...",
+      "length": 152,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 588,
+      "content_preview": "| Name | Symbol | Definition | SI unit | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| nuclear quad...",
+      "length": 1014,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 589,
+      "content_preview": "| $\\chi$ | $\\chi=e q_{z z} Q / h$ | Hz | 15 |\n| spin-lattice relaxation time (longitudinal) for nucl...",
+      "length": 740,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 590,
+      "content_preview": "| $\\sigma_{\\mathrm{A}}$ | $B_{\\mathrm{A}}=\\left(1-\\sigma_{\\mathrm{A}}\\right) B_{0}$ | 1 | 25 |\n| cor...",
+      "length": 281,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 591,
+      "content_preview": "as $\\chi=e^{2} q_{z z} Q / h$. $\\boldsymbol{q}$ has principal components $q_{X X}, q_{Y Y}, q_{Z Z}$...",
+      "length": 2891,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 592,
+      "content_preview": "| Angular momentum ${ }^{1}$ | Operator symbol | Quantum number symbol | | | Notes |\n| :--- | :--- |...",
+      "length": 1019,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 593,
+      "content_preview": "(1) In all cases the vector operator and its components are related to the quantum numbers by eigenv...",
+      "length": 113,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 594,
+      "content_preview": "s analogous to: $$ \\widehat{J}^{2} \\psi=J(J+1) \\psi, \\quad \\widehat{J}_{Z} \\psi=M_{J} \\psi, \\quad \\t...",
+      "length": 1368,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 595,
+      "content_preview": "|k|$. However, in theoretical discussions all component quantum numbers are usually treated as signe...",
+      "length": 809,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 596,
+      "content_preview": "$ quantum number about the $a$ and $c$ axes in the prolate and oblate symmetric top limits respectiv...",
+      "length": 252,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 597,
+      "content_preview": "| identity | $E$ |\n| :--- | :--- |\n| permutation | $P, p$ |\n| space-fixed inversion | $E^{*},(P)$ |\n...",
+      "length": 163,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 598,
+      "content_preview": "The permutation operation $P$ permutes the labels of identical nuclei (see [32] for notations). Exam...",
+      "length": 898,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 599,
+      "content_preview": ". The inversion operation $E^{*}$ reverses the sign of all particle coordinates in the space-fixed o...",
+      "length": 819,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 600,
+      "content_preview": ". It is also called the parity operator and then frequently denoted by $P$, although this cannot be ...",
+      "length": 879,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 601,
+      "content_preview": ". The convention for irreducible representations (symmetry species) still vary [32,42,47-50]. It is ...",
+      "length": 773,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 602,
+      "content_preview": "| identity | $E$ | rotation by $2 \\pi / n$ | $C_{n}$ |\n| :--- | :--- | :--- | :--- |\n| reflection | ...",
+      "length": 268,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 604,
+      "content_preview": ". Wavefunctions that are unchanged or change sign under $i$ are labeled g (gerade) or u (ungerade) r...",
+      "length": 739,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 605,
+      "content_preview": ". Wavefunctions that are unchanged or change sign under $\\sigma_{\\mathrm{h}}$ have species labels wi...",
+      "length": 829,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 606,
+      "content_preview": ". For more detailed rules see [28-32]. ### 4.6.5 Other symbols and conventions in optical spectrosco...",
+      "length": 793,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 607,
+      "content_preview": ". ### 4.6.5 Other symbols and conventions in optical spectroscopy ## (i) Term symbols for atomic sta...",
+      "length": 896,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 608,
+      "content_preview": ". The corresponding lower case letters are used for the orbital angular momentum of a single electro...",
+      "length": 898,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 609,
+      "content_preview": ". If either $L$ or $S$ is zero only one value of $J$ is possible, and the subscript is then usually ...",
+      "length": 875,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 610,
+      "content_preview": ". Finally, the electron configuration of an atom is indicated by giving the occupation of each one-e...",
+      "length": 821,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 611,
+      "content_preview": ". $$ \\begin{array}{ll} \\text { Examples } & \\mathrm{B}:(1 \\mathrm{~s})^{2}(2 \\mathrm{~s})^{2}(2 \\mat...",
+      "length": 893,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 612,
+      "content_preview": ". Omission of the superscript ${ }^{\\mathrm{e}}$ is then to be interpreted as even parity (positive ...",
+      "length": 829,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 613,
+      "content_preview": ". ## (ii) Term symbols for molecular states The electronic states of molecules are labeled by the sy...",
+      "length": 812,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 614,
+      "content_preview": ". As for atoms, the spin multiplicity ( $2 S+1$ ) may be indicated by a left superscript. For linear...",
+      "length": 888,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 615,
+      "content_preview": ". For linear molecules the value of $\\Omega(=\\Lambda+\\Sigma)$ may be added as a right subscript (ana...",
+      "length": 890,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 616,
+      "content_preview": ". If the value of $\\Omega$ is not specified, the term symbol is taken to refer to all component stat...",
+      "length": 882,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 617,
+      "content_preview": ". The electronic states of molecules are also given empirical single letter labels as follows. The g...",
+      "length": 772,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 618,
+      "content_preview": ". In polyatomic molecules (but not diatomic molecules) it is customary to add a tilde (e.g. $\\wideti...",
+      "length": 765,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 619,
+      "content_preview": ".g. $\\widetilde{\\mathrm{X}}$ ) to these empirical labels to prevent possible confusion with the symm...",
+      "length": 839,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 620,
+      "content_preview": ". Examples The ground state of CH is $(1 \\sigma)^{2}(2 \\sigma)^{2}(3 \\sigma)^{2}(1 \\pi)^{1}, \\mathrm...",
+      "length": 784,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 621,
+      "content_preview": ". Transitions are generally indicated by giving the excited-state label, followed by the groundstate...",
+      "length": 806,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 622,
+      "content_preview": ". } \\end{array} $$ A more compact notation [51] may be used to label vibronic (or vibrational) trans...",
+      "length": 799,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 623,
+      "content_preview": ". When $v_{r}^{\\prime}=v_{r}^{\\prime \\prime}=0$ the corresponding index is suppressed. Example $\\qua...",
+      "length": 697,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 624,
+      "content_preview": ". Example $\\quad 2_{0}^{2} 3_{1}^{1} \\quad$ denotes the transition $(0,2,1)-(0,0,1)$. In order to de...",
+      "length": 825,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 625,
+      "content_preview": ". In order to denote transitions within the same electronic state one may use matrix notation or an ...",
+      "length": 867,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 626,
+      "content_preview": ". Example $\\quad 2_{20}$ or $2_{2 \\leftarrow 0}$ denotes a vibrational transition within the electro...",
+      "length": 838,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 628,
+      "content_preview": "### 4.7 ELECTROMAGNETIC RADIATION The quantities and symbols given here have been selected on the ba...",
+      "length": 5543,
+      "issues": [
+        "Too long",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 629,
+      "content_preview": "| Name | Symbol | Definition | SI unit | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| wavelength |...",
+      "length": 2062,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 630,
+      "content_preview": "(1) When there is no risk of ambiguity the subscript denoting vacuum is often omitted. $n$ denotes t...",
+      "length": 710,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 631,
+      "content_preview": ".e. luminous quantities and photon quantities. Subscripts e for energetic, v for visible, and p for ...",
+      "length": 781,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 632,
+      "content_preview": ". Subscripts e for energetic, v for visible, and p for photon may be added whenever confusion betwee...",
+      "length": 865,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 633,
+      "content_preview": ". The units used for luminous quantities are derived from the base unit candela (cd). $$ \\begin{arra...",
+      "length": 859,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 634,
+      "content_preview": ". Additional subscripts to distinguish absorbed (abs), transmitted (tr) or reflected (refl) quantiti...",
+      "length": 830,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 636,
+      "content_preview": "| Name | Symbol | Definition | SI unit | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| fluence | $F...",
+      "length": 1612,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 637,
+      "content_preview": "| $\\sigma$ | $M_{\\mathrm{bb}}=\\sigma T^{4}$ | $\\mathrm{W} \\mathrm{m}^{-2} \\mathrm{~K}^{-4}$ | 13 |\n|...",
+      "length": 6861,
+      "issues": [
+        "Too long",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 638,
+      "content_preview": "| Name | Symbol | Definition | SI unit | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| integrated a...",
+      "length": 1917,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 639,
+      "content_preview": "(17) $G_{i j}$ denotes the integrated absorption cross section for the transition $j \\leftarrow i$ o...",
+      "length": 242,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 640,
+      "content_preview": "|E_{j}-E_{i}\\right|=h c \\widetilde{\\nu}_{i j}$, and $B_{j i}=B_{i j}$ in the defining equation. The ...",
+      "length": 868,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 641,
+      "content_preview": ". The coefficients $B$ are defined here using energy density $\\rho_{\\widetilde{\\nu}}$ in terms of wa...",
+      "length": 2954,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 642,
+      "content_preview": "s $$ G_{\\text {net }}=\\Gamma / N_{\\mathrm{A}} \\approx A /\\left(\\widetilde{\\nu}_{0} N_{\\mathrm{A}}\\ri...",
+      "length": 2650,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 643,
+      "content_preview": "| Quantity | SI unit | Common unit | Transformation coefficient |\n| :--- | :--- | :--- | :--- |\n| $A...",
+      "length": 1005,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 644,
+      "content_preview": "Conventions for absorption intensities in condensed phases can be found in Section 2.7.2 of the Gree...",
+      "length": 457,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 645,
+      "content_preview": "|M_{f i}\\right|^{2} \\\\ \\left(G_{f i} / \\mathrm{pm}^{2}\\right) & \\approx 41.624\\left|M_{f i} / \\mathr...",
+      "length": 370,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 646,
+      "content_preview": "i\\rangle$ is the Cartesian component of the transition dipole moment between states $f$ and $i$ (see...",
+      "length": 896,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 647,
+      "content_preview": ". In electronic spectroscopy one also often uses the 'oscillator strength', a quantity of dimension ...",
+      "length": 797,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 648,
+      "content_preview": ".4992 \\times 10^{-14}\\left(\\frac{A_{f i}}{\\mathrm{~s}^{-1}}\\right)\\left(\\frac{\\lambda_{f i}}{\\mathrm...",
+      "length": 833,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 649,
+      "content_preview": ". 4. (24) The definitions given here relate the absorbance $A_{10}$ or $A_{\\mathrm{e}}$ to the inter...",
+      "length": 743,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 650,
+      "content_preview": ". However the subscript i on the absorptance $\\alpha$ is often omitted. Experimental data must inclu...",
+      "length": 823,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 652,
+      "content_preview": "### 4.8 SOLID STATE See also [58] and the International Tables for Crystallography, Volume A [59]. \n...",
+      "length": 2954,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 653,
+      "content_preview": "| Name | Symbol | Definition | SI unit | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| Bravais latt...",
+      "length": 2584,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 654,
+      "content_preview": "(1) $n_{1}, n_{2}$ and $n_{3}$ are integers. The unit cell lengths $a, b$ and $c$ are the norms of $...",
+      "length": 268,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 655,
+      "content_preview": "s or lattice parameters. (2) These are sometimes defined by $\\boldsymbol{a}_{i} \\cdot \\boldsymbol{b}...",
+      "length": 2248,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 656,
+      "content_preview": "| Miller indices of a crystal face, or of a single net plane | (hkl) or $\\left(h_{1} h_{2} h_{3}\\rig...",
+      "length": 562,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 657,
+      "content_preview": "The variables $u, v$ and $w$ are integer numbers; they denote coordinates of a primitive lattice poi...",
+      "length": 527,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 658,
+      "content_preview": "| Name | Symbol | Definition | SI unit | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| Boltzmann co...",
+      "length": 2356,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 659,
+      "content_preview": "| $k, k_{\\mathrm{B}}$ | | $\\mathrm{J} \\mathrm{K}^{-1}$ | |\n| (molar) gas constant",
+      "length": 81,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 660,
+      "content_preview": "| $R$ | $R=N_{\\mathrm{A}} k$ | $\\mathrm{J} \\mathrm{K}^{-1} \\mathrm{~mol}^{-1}$ | 1 |\n| molecular vel...",
+      "length": 2225,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 661,
+      "content_preview": "(Section 4.10, p. 44). Concerning the name \"molar gas constant",
+      "length": 62,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 662,
+      "content_preview": "\", see footnote 2 on p. 4. (2) $r$ is the molecular position vector and $m$ is the mass of the molec...",
+      "length": 660,
+      "issues": [
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    },
+    {
+      "chunk_id": 663,
+      "content_preview": "|\\Psi_{k}\\right\\rangle$ refers to the quantum state $k$ of the system and $p_{k}$ to the probability...",
+      "length": 334,
+      "issues": [
+        "Broken equation",
+        "Incomplete sentence"
+      ],
+      "source": "unknown"
+    }
+  ],
+  "recommendations": [
+    "Some chunks are too short - may lose context",
+    "Some chunks are too long - may be hard to process",
+    "Many chunks have incomplete sentences - adjust chunk boundaries",
+    "Some equations are broken across chunks - improve equation detection"
+  ]
+}
